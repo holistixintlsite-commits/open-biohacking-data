@@ -620,8 +620,8 @@
       ],
       "name": "dataset_manifest-json",
       "encodingFormat": "application/json",
-      "contentSize": "2274 bytes",
-      "sha256": "ba7d31beee446765bdd8c64770ab58f55cb157a94814a00efa7ea3d4e4370c7b",
+      "contentSize": "2162 bytes",
+      "sha256": "e541e5f082bacde0d807fc8a7bd4acfa4d3573cef7c8a34e68b046cd707eebbb",
       "isPartOf": {
         "@id": "./"
       }

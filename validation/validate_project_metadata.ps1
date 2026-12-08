@@ -123,6 +123,65 @@ if ($manifestPath) {
 }
 
 # ---------------------------------
+# Canonical dataset manifest paths
+# ---------------------------------
+
+$datasetManifestPath = Require-File "data/master/dataset_manifest.json"
+
+if ($datasetManifestPath -and $m.project.dataset_version -ceq "1.2") {
+    $datasetVersion = $m.project.dataset_version
+    $datasetDirectory = "data/datasets/v$datasetVersion"
+    $canonicalFiles = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+    $seenPaths = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+
+    Get-ChildItem -LiteralPath (Join-Path $Root $datasetDirectory) -File |
+        Where-Object { $_.Extension -in @(".csv", ".json") } |
+        ForEach-Object { [void]$canonicalFiles.Add("$datasetDirectory/$($_.Name)") }
+
+    try {
+        $datasetManifest = Get-Content -LiteralPath $datasetManifestPath -Raw | ConvertFrom-Json -NoEnumerate
+    }
+    catch {
+        Add-Error "data/master/dataset_manifest.json is invalid JSON."
+        $datasetManifest = $null
+    }
+
+    if ($datasetManifest -isnot [array] -or $datasetManifest.Count -eq 0) {
+        Add-Error "data/master/dataset_manifest.json must contain a nonempty list of datasets."
+    }
+
+    foreach ($entry in $datasetManifest) {
+        $datasetId = $entry.dataset_id
+        if ($datasetId -isnot [string] -or $datasetId -cnotmatch '^[a-z0-9]+(?:-[a-z0-9]+)*\z' -or $entry.version -cne $datasetVersion) {
+            Add-Error "Invalid dataset ID or version in dataset manifest: '$datasetId' (version '$($entry.version)')."
+            continue
+        }
+
+        foreach ($extension in @("csv", "json")) {
+            $field = "${extension}_file"
+            $path = $entry.$field
+            $expected = "$datasetDirectory/${datasetId}-v$datasetVersion.$extension"
+
+            if ($path -isnot [string] -or $path -cne $expected) {
+                Add-Error "Invalid dataset manifest path for '$datasetId' ($field): '$path'. Expected '$expected'."
+            }
+            elseif (-not $canonicalFiles.Contains($path)) {
+                Add-Error "Dataset manifest path does not exist: $path"
+            }
+            elseif (-not $seenPaths.Add($path)) {
+                Add-Error "Duplicate dataset manifest path: $path"
+            }
+        }
+    }
+
+    foreach ($path in $canonicalFiles) {
+        if (-not $seenPaths.Contains($path)) {
+            Add-Error "Canonical dataset file missing from dataset manifest: $path"
+        }
+    }
+}
+
+# ---------------------------------
 # Required transparency files
 # ---------------------------------
 

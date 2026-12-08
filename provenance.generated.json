@@ -24,7 +24,7 @@
     },
     {
       "path": "datapackage.json",
-      "sha256": "d1ac80a1cabf57b5427712d86f54b4b449521e8d38cde7d9a2ce793910283d49",
+      "sha256": "339a5b8750d8362045c7f90dfd140321b8d6887164a5271f84d8844a99465207",
       "bytes": 39201,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
@@ -48,7 +48,7 @@
     },
     {
       "path": "ro-crate-metadata.json",
-      "sha256": "f153ff73ff3a961a77aa793e20e2f0c465baa6fa3935ba8aa74fbd83746f1958",
+      "sha256": "6c2ba4a85fcecf565abce026474544810f4d61c468f5986733487378dfe541f3",
       "bytes": 28332,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },

@@ -17,9 +17,9 @@ https://creativecommons.org/licenses/by/4.0/
 Suggested attribution:
 
 Holistix Open Biohacking Data Project, Holistix International.
-Current project release: v1.4
+Current project release: v1.5.0
 Canonical dataset version: v1.2
 Concept DOI: https://doi.org/10.5281/zenodo.20978709
-Current release DOI: https://doi.org/10.5281/zenodo.21574706
+Current release DOI: https://doi.org/10.5281/zenodo.21862535
 
 This license applies to the project data and structured dataset content unless a specific file or third-party source states otherwise. Third-party source material remains subject to its original rights and terms.

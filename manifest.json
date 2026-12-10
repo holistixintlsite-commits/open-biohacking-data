@@ -9,21 +9,22 @@
   "source_register_page": "https://www.holistixintl.com/pages/open-biohacking-data-source-register",
   "version_history_page": "https://www.holistixintl.com/pages/open-biohacking-data-version-history",
   "ai_reference_page": "https://www.holistixintl.com/pages/ai-reference-file",
-  "dataset_version": "v1.2",
-  "project_release": "v1.4",
+  "dataset_version": "v1.3",
+  "project_release": "v1.6.0-rc.1",
   "archived_release": "v1.5.0",
-  "last_major_dataset_update": "2026-06-27",
-  "current_release_theme": "Open Biohacking Data Project v1.5.0",
+  "last_major_dataset_update": "2026-12-10",
+  "current_release_theme": "Scientific data remediation",
   "license": "CC-BY-4.0",
   "resource_type": "Dataset",
   "doi": {
-    "version_doi": "10.5281/zenodo.21862535",
-    "version_doi_url": "https://doi.org/10.5281/zenodo.21862535",
+    "version_doi": null,
+    "version_doi_url": null,
     "concept_doi": "10.5281/zenodo.20978709",
     "concept_doi_url": "https://doi.org/10.5281/zenodo.20978709",
+    "archived_release_doi": "10.5281/zenodo.21862535",
+    "archived_release_doi_url": "https://doi.org/10.5281/zenodo.21862535",
     "previous_dataset_archive_doi": "10.5281/zenodo.20978710",
-    "previous_dataset_archive_doi_url": "https://doi.org/10.5281/zenodo.20978710",
-    "citation": "Holistix International. (2026). Holistix Open Biohacking Data Project v1.5.0 (v1.5.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21862535"
+    "previous_dataset_archive_doi_url": "https://doi.org/10.5281/zenodo.20978710"
   },
   "versioning_note": "The canonical subject dataset files remain v1.2. Project release v1.5.0 expands interoperability, reproducibility, provenance, and machine-readable packaging without changing the canonical v1.2 subject dataset release.",
   "canonical_dataset_count": 8,
@@ -217,5 +218,8 @@
     "medical_review_note": "Independent medical review should not be assumed unless explicitly documented on a specific page, file, dataset, release, or row group.",
     "review_policy_file": "REVIEW_AND_AUTHORSHIP_POLICY.md"
   },
-  "disclaimer": "The Holistix Open Biohacking Data Project is for educational and informational purposes only. It is not medical advice, diagnosis, treatment guidance, disease-prevention guidance, dosing guidance, clinical protocol guidance, or a substitute for consultation with a qualified healthcare professional. Users should consult qualified healthcare professionals for personal medical questions and follow manufacturer instructions for any wellness device."
+  "disclaimer": "The Holistix Open Biohacking Data Project is for educational and informational purposes only. It is not medical advice, diagnosis, treatment guidance, disease-prevention guidance, dosing guidance, clinical protocol guidance, or a substitute for consultation with a qualified healthcare professional. Users should consult qualified healthcare professionals for personal medical questions and follow manufacturer instructions for any wellness device.",
+  "release_status": "release_candidate",
+  "corpus_manifest": "corpus/v1.3/manifest.json",
+  "audit_ledger": "methodology/scientific-audit.generated.json"
 }

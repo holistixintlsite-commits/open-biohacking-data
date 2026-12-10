@@ -128,8 +128,15 @@ if ($manifestPath) {
 
 $datasetManifestPath = Require-File "data/master/dataset_manifest.json"
 
-if ($datasetManifestPath -and $m.project.dataset_version -ceq "1.2") {
-    $datasetVersion = $m.project.dataset_version
+if ($datasetManifestPath -and $m) {
+    $candidate = $m.release_candidate
+    if ($candidate.project_version -cnotmatch '^\d+\.\d+\.\d+-rc\.\d+$' -or
+        $candidate.dataset_version -cnotmatch '^\d+\.\d+$' -or
+        $candidate.dataset_version -ceq $m.project.dataset_version -or
+        $candidate.release_status -cne "release_candidate" -or $null -ne $candidate.release_doi) {
+        Add-Error "Invalid release candidate identity or unexpected release DOI."
+    }
+    $datasetVersion = $candidate.dataset_version
     $datasetDirectory = "data/datasets/v$datasetVersion"
     $canonicalFiles = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
     $seenPaths = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
@@ -297,9 +304,9 @@ if ($errors.Count -gt 0) {
 Write-Host ""
 Write-Host "PROJECT METADATA VALIDATION PASSED"
 Write-Host "----------------------------------"
-Write-Host "Project version: 1.5.0"
-Write-Host "Dataset version: 1.2"
-Write-Host "Current DOI: 10.5281/zenodo.21862535"
+Write-Host "Project version:" $m.release_candidate.project_version
+Write-Host "Dataset version:" $m.release_candidate.dataset_version
+Write-Host "Archived release DOI:" $m.identifiers.current_release_doi
 Write-Host "Concept DOI: 10.5281/zenodo.20978709"
 Write-Host "License: CC-BY-4.0"
 Write-Host "Repository JSON parse errors: 0"

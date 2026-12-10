@@ -1,10 +1,10 @@
 # Holistix Open Biohacking Data Dictionary
 
-Project release: **v1.5.0**
+Project release: **v1.6.0-rc.1**
 
-Canonical subject dataset release: **v1.2**
+Canonical subject dataset release: **v1.3**
 
-Release status: **published**
+Release status: **release_candidate**
 
 This document is generated from the tabular schemas embedded in datapackage.json.
 
@@ -12,7 +12,7 @@ This document is generated from the tabular schemas embedded in datapackage.json
 
 ## Schema Principles
 
-- Dataset structure is derived from the canonical v1.2 CSV files.
+- Dataset structure is derived from the canonical v1.3 CSV files.
 - Field types describe current machine-readable representation.
 - Project and subject dataset versions are independently managed.
 - Row-level citation fields preserve source attribution and citation context.
@@ -20,11 +20,11 @@ This document is generated from the tabular schemas embedded in datapackage.json
 
 ## Blue Light Therapy Reference Index
 
-Resource name: blue-light-therapy-reference-index-v1.2-csv
+Resource name: blue-light-therapy-reference-index-v1.3-csv
 
-Path: data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.csv
+Path: data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -50,11 +50,11 @@ Field count: 17
 
 ## Hydrogen Water Reference Index
 
-Resource name: hydrogen-water-reference-index-v1.2-csv
+Resource name: hydrogen-water-reference-index-v1.3-csv
 
-Path: data/datasets/v1.2/hydrogen-water-reference-index-v1.2.csv
+Path: data/datasets/v1.3/hydrogen-water-reference-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -80,11 +80,11 @@ Field count: 17
 
 ## Infrared Therapy Reference Index
 
-Resource name: infrared-therapy-reference-index-v1.2-csv
+Resource name: infrared-therapy-reference-index-v1.3-csv
 
-Path: data/datasets/v1.2/infrared-therapy-reference-index-v1.2.csv
+Path: data/datasets/v1.3/infrared-therapy-reference-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -110,11 +110,11 @@ Field count: 17
 
 ## Negative Ion Safety Index
 
-Resource name: negative-ion-safety-index-v1.2-csv
+Resource name: negative-ion-safety-index-v1.3-csv
 
-Path: data/datasets/v1.2/negative-ion-safety-index-v1.2.csv
+Path: data/datasets/v1.3/negative-ion-safety-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -140,11 +140,11 @@ Field count: 17
 
 ## Pemf Contraindications Database
 
-Resource name: pemf-contraindications-database-v1.2-csv
+Resource name: pemf-contraindications-database-v1.3-csv
 
-Path: data/datasets/v1.2/pemf-contraindications-database-v1.2.csv
+Path: data/datasets/v1.3/pemf-contraindications-database-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 16
 
@@ -169,11 +169,11 @@ Field count: 16
 
 ## Pemf Frequency Index
 
-Resource name: pemf-frequency-index-v1.2-csv
+Resource name: pemf-frequency-index-v1.3-csv
 
-Path: data/datasets/v1.2/pemf-frequency-index-v1.2.csv
+Path: data/datasets/v1.3/pemf-frequency-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -199,11 +199,11 @@ Field count: 17
 
 ## Red Light Dose Index
 
-Resource name: red-light-dose-index-v1.2-csv
+Resource name: red-light-dose-index-v1.3-csv
 
-Path: data/datasets/v1.2/red-light-dose-index-v1.2.csv
+Path: data/datasets/v1.3/red-light-dose-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -229,11 +229,11 @@ Field count: 17
 
 ## Terahertz Device Reference Index
 
-Resource name: terahertz-device-reference-index-v1.2-csv
+Resource name: terahertz-device-reference-index-v1.3-csv
 
-Path: data/datasets/v1.2/terahertz-device-reference-index-v1.2.csv
+Path: data/datasets/v1.3/terahertz-device-reference-index-v1.3.csv
 
-Dataset version: 1.2
+Dataset version: 1.3
 
 Field count: 17
 
@@ -261,7 +261,7 @@ Field count: 17
 
 This matrix shows which fields occur in each canonical subject dataset.
 
-| Field | blue-light-therapy | hydrogen-water | infrared-therapy | negative-ion-safety | pemf-contraindications | pemf-frequency | red-light-dose | terahertz-device |
+| Field | blue-light-therapy-reference-index-v1.3-csv | hydrogen-water-reference-index-v1.3-csv | infrared-therapy-reference-index-v1.3-csv | negative-ion-safety-index-v1.3-csv | pemf-contraindications-database-v1.3-csv | pemf-frequency-index-v1.3-csv | red-light-dose-index-v1.3-csv | terahertz-device-reference-index-v1.3-csv |
 |---|---|---|---|---|---|---|---|---|
 | citation_note | YES | YES | YES | YES | YES | YES | YES | YES |
 | claim_type | YES | YES | YES | YES | YES | YES | YES | YES |

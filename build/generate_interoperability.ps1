@@ -1,12 +1,14 @@
 param(
-    [string]$Root = (Split-Path -Parent $PSScriptRoot),
-    [string]$ProjectVersion = "1.5.0",
-    [string]$DatasetVersion = "1.2"
+    [string]$Root = (Split-Path -Parent $PSScriptRoot)
 )
 
 $ErrorActionPreference = "Stop"
 
-$datasetDir = Join-Path $Root "data\datasets\v1.2"
+$metadata = Get-Content (Join-Path $Root "project_metadata.json") -Raw | ConvertFrom-Json -DateKind String
+$candidate = $metadata.release_candidate
+$ProjectVersion = $candidate.project_version
+$DatasetVersion = $candidate.dataset_version
+$datasetDir = Join-Path $Root "data/datasets/v$DatasetVersion"
 $masterDir = Join-Path $Root "data\master"
 $productTwinDir = Join-Path $Root "data\product-twins"
 $schemaDir = Join-Path $Root "schemas"
@@ -94,6 +96,7 @@ foreach ($file in $csvFiles) {
 
     $schemaMap[$datasetName] = [ordered]@{
         fields = @($fields)
+        primaryKey = @("record_id")
     }
 }
 
@@ -132,7 +135,6 @@ Get-ChildItem $datasetDir -File |
 
             $resources += [ordered]@{
                 name = "$baseName-json"
-                type = "file"
                 path = $relative
                 format = "json"
                 mediatype = "application/json"
@@ -160,7 +162,6 @@ Get-ChildItem $masterDir -File |
 
         $resources += [ordered]@{
             name = "$baseName-json"
-            type = "file"
             path = $relative
             format = "json"
             mediatype = "application/json"
@@ -186,7 +187,6 @@ Get-ChildItem $productTwinDir -File |
 
         $resources += [ordered]@{
             name = "product-twin-$baseName-json"
-            type = "file"
             path = $relative
             format = "json"
             mediatype = "application/json"
@@ -212,7 +212,6 @@ Get-ChildItem $schemaDir -File |
 
         $resources += [ordered]@{
             name = "schema-$baseName-json"
-            type = "file"
             path = $relative
             format = "json"
             mediatype = "application/schema+json"
@@ -228,25 +227,38 @@ Get-ChildItem $schemaDir -File |
 # Methodology documents.
 # --------------------------------------------------
 
-Get-ChildItem $methodologyDir -File |
-    Sort-Object Name |
+$formats = @{
+    ".md" = @("md", "text/markdown")
+    ".psv" = @("psv", "text/plain")
+    ".json" = @("json", "application/json")
+    ".jsonl" = @("jsonl", "application/x-ndjson")
+}
+$additionalFiles = Get-ChildItem $methodologyDir, (Join-Path $Root "corpus/v$DatasetVersion"), (Join-Path $Root "data/jsonl/v$DatasetVersion") -File
+$additionalFiles |
+    Sort-Object FullName |
     ForEach-Object {
 
         $baseName = [System.IO.Path]::GetFileNameWithoutExtension($_.Name).ToLowerInvariant()
         $relative = $_.FullName.Substring($Root.Length + 1).Replace("\","/")
         $sha256 = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower()
 
+        $format, $mediatype = $formats[$_.Extension]
+        if (!$format) { throw "Unsupported resource extension: $relative" }
+        $role = switch -Wildcard ($relative) {
+            "corpus/*" { "educational-corpus" }
+            "data/jsonl/*" { "subject-dataset-export" }
+            default { "methodology-documentation" }
+        }
         $resources += [ordered]@{
-            name = "methodology-$baseName-md"
-            type = "file"
+            name = "$role-$baseName-$format"
             path = $relative
-            format = "md"
-            mediatype = "text/markdown"
+            format = $format
+            mediatype = $mediatype
             encoding = "utf-8"
             bytes = $_.Length
             hash = "sha256:$sha256"
-            role = "methodology-documentation"
-            canonical = $true
+            role = $role
+            canonical = $role -eq "methodology-documentation"
         }
     }
 
@@ -262,7 +274,7 @@ $package = [ordered]@{
     description = "Open structured reference data for wellness technologies, product specifications, safety information, evidence metadata, claim boundaries, provenance, and machine-readable product intelligence."
     version = $ProjectVersion
     dataset_version = $DatasetVersion
-    release_status = "published"
+    release_status = $candidate.release_status
     id = "https://doi.org/10.5281/zenodo.20978709"
     homepage = "https://www.holistixintl.com/pages/open-biohacking-data-index"
     repository = "https://github.com/holistixintlsite-commits/open-biohacking-data"
@@ -277,15 +289,15 @@ $package = [ordered]@{
 
     identifiers = [ordered]@{
         concept_doi = "10.5281/zenodo.20978709"
-        release_doi = "10.5281/zenodo.21862535"
-        previous_release_doi = "10.5281/zenodo.21574706"
+        release_doi = $candidate.release_doi
+        previous_release_doi = $metadata.identifiers.current_release_doi
     }
 
     versioning = [ordered]@{
         project_release = $ProjectVersion
         canonical_subject_dataset_release = $DatasetVersion
-        previous_project_release = "1.4"
-        previous_project_release_doi = "10.5281/zenodo.21574706"
+        previous_project_release = $metadata.project.project_version
+        previous_project_release_doi = $metadata.identifiers.current_release_doi
         versioning_rule = "Project release versions and subject dataset versions are independently managed. A project release does not automatically increment unchanged subject datasets."
     }
 
@@ -302,9 +314,7 @@ $package = [ordered]@{
     resources = @($resources)
 }
 
-$package |
-    ConvertTo-Json -Depth 100 |
-    Set-Content $datapackagePath -Encoding utf8
+[IO.File]::WriteAllText($datapackagePath, (($package | ConvertTo-Json -Depth 100).ReplaceLineEndings("`n") + "`n"))
 
 # --------------------------------------------------
 # Human-readable data dictionary.
@@ -322,7 +332,7 @@ $lines.Add("Project release: **v$ProjectVersion**")
 $lines.Add("")
 $lines.Add("Canonical subject dataset release: **v$DatasetVersion**")
 $lines.Add("")
-$lines.Add("Release status: **published**")
+$lines.Add("Release status: **$($candidate.release_status)**")
 $lines.Add("")
 $lines.Add("This document is generated from the tabular schemas embedded in datapackage.json.")
 $lines.Add("")
@@ -339,8 +349,8 @@ $lines.Add("")
 
 foreach ($resource in $csvResources) {
 
-    $title = $resource.name -replace '-v1\.2-csv$','' -replace '-',' '
-    $title = (Get-Culture).TextInfo.ToTitleCase($title)
+    $title = $resource.name -replace "-v$([regex]::Escape($DatasetVersion))-csv$","" -replace "-"," "
+    $title = [Globalization.CultureInfo]::InvariantCulture.TextInfo.ToTitleCase($title)
 
     $lines.Add("## $title")
     $lines.Add("")
@@ -416,8 +426,8 @@ $lines.Add("Generator: build/generate_interoperability.ps1")
 $lines.Add("")
 $lines.Add("Concept DOI: 10.5281/zenodo.20978709")
 
-$dictionaryText = ($lines -join "`r`n").TrimEnd("`r","`n") + "`r`n"
-Set-Content $dataDictionaryPath $dictionaryText -Encoding utf8 -NoNewline
+$dictionaryText = ($lines -join "`n").TrimEnd("`n") + "`n"
+[IO.File]::WriteAllText($dataDictionaryPath, $dictionaryText)
 
 Write-Host ""
 Write-Host "INTEROPERABILITY GENERATION PASSED"

@@ -5,7 +5,7 @@
   "name": "Holistix Open Biohacking Data Project",
   "description": "Open structured reference data for wellness technologies, product specifications, safety information, evidence metadata, claim boundaries, provenance, and machine-readable product intelligence.",
   "url": "https://www.holistixintl.com/pages/open-biohacking-data-index",
-  "version": "1.5.0",
+  "version": "1.6.0-rc.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "codeRepository": "https://github.com/holistixintlsite-commits/open-biohacking-data",
   "dataset": [
@@ -14,8 +14,8 @@
       "@id": "https://www.holistixintl.com/pages/blue-light-therapy-reference-index",
       "url": "https://www.holistixintl.com/pages/blue-light-therapy-reference-index",
       "name": "Blue Light Therapy Reference Index",
-      "identifier": "blue-light-therapy-reference-index-v1.2",
-      "version": "1.2",
+      "identifier": "blue-light-therapy-reference-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -23,27 +23,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "blue-light-therapy-reference-index-v1.2-csv",
+          "name": "blue-light-therapy-reference-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.csv",
-          "contentSize": "14913 bytes",
-          "sha256": "e091fb437544254d49f65a383e6c1737417748dbac95ba6bfc3a5e286447436f"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.csv",
+          "contentSize": "11630 bytes",
+          "sha256": "19eceaaed6c1496d5f0b7c924c57d31e9f5d78be6df641a752e28676df740d84"
         },
         {
           "@type": "DataDownload",
-          "name": "blue-light-therapy-reference-index-v1.2-json",
+          "name": "blue-light-therapy-reference-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.json",
-          "contentSize": "23798 bytes",
-          "sha256": "f573b829946016e3361238c5e1908da3b0b870b8b87ea9529cf1c6dc5eb5a0e2"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.json",
+          "contentSize": "20554 bytes",
+          "sha256": "beb7205feed2e705b8b755c00a03194b4d11ee06d7ad59cd09ce869a767ba661"
         },
         {
           "@type": "DataDownload",
-          "name": "blue-light-therapy-reference-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/blue-light-therapy-reference-index-v1.2.jsonl",
-          "contentSize": "20151 bytes",
-          "sha256": "59f594ce16b70af309339630b54d55073b8ca0df3fca2216ec8162c5c37b3d40"
+          "name": "blue-light-therapy-reference-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/blue-light-therapy-reference-index-v1.3.jsonl",
+          "contentSize": "16906 bytes",
+          "sha256": "b87a8fb2d5aaebe844474e4807ecd0f1a6cacd1ad45fdacd63f73d80a91a0e40"
         }
       ]
     },
@@ -52,8 +52,8 @@
       "@id": "https://www.holistixintl.com/pages/hydrogen-water-reference-index",
       "url": "https://www.holistixintl.com/pages/hydrogen-water-reference-index",
       "name": "Hydrogen Water Reference Index",
-      "identifier": "hydrogen-water-reference-index-v1.2",
-      "version": "1.2",
+      "identifier": "hydrogen-water-reference-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -61,27 +61,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "hydrogen-water-reference-index-v1.2-csv",
+          "name": "hydrogen-water-reference-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/hydrogen-water-reference-index-v1.2.csv",
-          "contentSize": "9694 bytes",
-          "sha256": "08148580b549d0b7dc2239c7bec7f8d7400b8a7e7ecb887ee273765a4ee3a922"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/hydrogen-water-reference-index-v1.3.csv",
+          "contentSize": "7489 bytes",
+          "sha256": "0274a6a4d5e639fc979b3e3ea5d399fad79d37aaf23dd3266794ddac47aab283"
         },
         {
           "@type": "DataDownload",
-          "name": "hydrogen-water-reference-index-v1.2-json",
+          "name": "hydrogen-water-reference-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/hydrogen-water-reference-index-v1.2.json",
-          "contentSize": "15280 bytes",
-          "sha256": "c761bc8e6b515923cb7ab5501b75b9496196b4c70b53fccf597e0dcec19ef4f1"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/hydrogen-water-reference-index-v1.3.json",
+          "contentSize": "13106 bytes",
+          "sha256": "b87b1c27eb6c1102edaaef35021db491fc7d2523958221a4624c1ed9d4926fea"
         },
         {
           "@type": "DataDownload",
-          "name": "hydrogen-water-reference-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/hydrogen-water-reference-index-v1.2.jsonl",
-          "contentSize": "12663 bytes",
-          "sha256": "a656aa279515e0bcfb9ee60e6945252761630862dbedca7c57565f77e5d8948c"
+          "name": "hydrogen-water-reference-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/hydrogen-water-reference-index-v1.3.jsonl",
+          "contentSize": "10488 bytes",
+          "sha256": "2d0934cde184ca6ea21cbaec7e32e04025f106adb2c5f5c71c9f325ed08a36d2"
         }
       ]
     },
@@ -90,8 +90,8 @@
       "@id": "https://www.holistixintl.com/pages/infrared-therapy-reference-index",
       "url": "https://www.holistixintl.com/pages/infrared-therapy-reference-index",
       "name": "Infrared Therapy Reference Index",
-      "identifier": "infrared-therapy-reference-index-v1.2",
-      "version": "1.2",
+      "identifier": "infrared-therapy-reference-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -99,27 +99,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "infrared-therapy-reference-index-v1.2-csv",
+          "name": "infrared-therapy-reference-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/infrared-therapy-reference-index-v1.2.csv",
-          "contentSize": "9922 bytes",
-          "sha256": "247dc7cd4e3bd2c150ee0a978dd426425215ea237eff0029bc37e27dfaa9a9c8"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/infrared-therapy-reference-index-v1.3.csv",
+          "contentSize": "7525 bytes",
+          "sha256": "6a25668f0068d20746e0ddc5bc8ff447a5dc78d31f5cb8d003e5b559a28a6e8c"
         },
         {
           "@type": "DataDownload",
-          "name": "infrared-therapy-reference-index-v1.2-json",
+          "name": "infrared-therapy-reference-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/infrared-therapy-reference-index-v1.2.json",
-          "contentSize": "15522 bytes",
-          "sha256": "e7948e12bc5e94a1c32654cd7db02abc9cba2303c954e9ada13c169b221ccd58"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/infrared-therapy-reference-index-v1.3.json",
+          "contentSize": "13152 bytes",
+          "sha256": "bae8f8072f8227976f0c3690edfac1feb46766fee40b7c149db5f202510f4586"
         },
         {
           "@type": "DataDownload",
-          "name": "infrared-therapy-reference-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/infrared-therapy-reference-index-v1.2.jsonl",
-          "contentSize": "12901 bytes",
-          "sha256": "84d68f920881fdf10082a50e797b24ad16ca25f10cdd07bd01ce1e896f6ce06f"
+          "name": "infrared-therapy-reference-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/infrared-therapy-reference-index-v1.3.jsonl",
+          "contentSize": "10530 bytes",
+          "sha256": "0593594568cdb73faa7c57996b9a4fc4ab31dbfb722412170f29686e2d6fcd8c"
         }
       ]
     },
@@ -128,8 +128,8 @@
       "@id": "https://www.holistixintl.com/pages/negative-ion-safety-index",
       "url": "https://www.holistixintl.com/pages/negative-ion-safety-index",
       "name": "Negative Ion Safety Index",
-      "identifier": "negative-ion-safety-index-v1.2",
-      "version": "1.2",
+      "identifier": "negative-ion-safety-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -137,27 +137,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "negative-ion-safety-index-v1.2-csv",
+          "name": "negative-ion-safety-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/negative-ion-safety-index-v1.2.csv",
-          "contentSize": "16774 bytes",
-          "sha256": "67de4ff323f30c3223e30d460312c1f3b7b7a0b6d7aca78c1750bab4486f70a7"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/negative-ion-safety-index-v1.3.csv",
+          "contentSize": "12859 bytes",
+          "sha256": "478812c5cad4766c82cbb0a592bbafa339be4a643329e76f8f91fbc5bc13fb4f"
         },
         {
           "@type": "DataDownload",
-          "name": "negative-ion-safety-index-v1.2-json",
+          "name": "negative-ion-safety-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/negative-ion-safety-index-v1.2.json",
-          "contentSize": "26096 bytes",
-          "sha256": "cde415a408503d44e404f21eab765b62962f5a4f2894fa1c125e639836a7684c"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/negative-ion-safety-index-v1.3.json",
+          "contentSize": "22246 bytes",
+          "sha256": "2c59a8027904fa87bb345c39e2c209793eee3969b79b4c3d85968f8321dcbb2b"
         },
         {
           "@type": "DataDownload",
-          "name": "negative-ion-safety-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/negative-ion-safety-index-v1.2.jsonl",
-          "contentSize": "22321 bytes",
-          "sha256": "b5f9538adc13b2e68166cb1361d45bf5267a731881b8d852e30c4a23de41d27a"
+          "name": "negative-ion-safety-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/negative-ion-safety-index-v1.3.jsonl",
+          "contentSize": "18470 bytes",
+          "sha256": "d453e22b85a0a5feeaed6b34c2fd0a0797c7080f53af83fdf6029c34a7d497c0"
         }
       ]
     },
@@ -165,9 +165,9 @@
       "@type": "Dataset",
       "@id": "https://www.holistixintl.com/pages/pemf-contraindications-database",
       "url": "https://www.holistixintl.com/pages/pemf-contraindications-database",
-      "name": "Pemf Contraindications Database",
-      "identifier": "pemf-contraindications-database-v1.2",
-      "version": "1.2",
+      "name": "PEMF Contraindications Database",
+      "identifier": "pemf-contraindications-database-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -175,27 +175,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "pemf-contraindications-database-v1.2-csv",
+          "name": "pemf-contraindications-database-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/pemf-contraindications-database-v1.2.csv",
-          "contentSize": "10516 bytes",
-          "sha256": "ee30f7362bad537c840de5f22d814ec1494af81f7e24829ce830ab60fdd28952"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/pemf-contraindications-database-v1.3.csv",
+          "contentSize": "9084 bytes",
+          "sha256": "16a9422d8acd83928963077e06b1aec2692acb18e866dceb0a87cccc654d7a89"
         },
         {
           "@type": "DataDownload",
-          "name": "pemf-contraindications-database-v1.2-json",
+          "name": "pemf-contraindications-database-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/pemf-contraindications-database-v1.2.json",
-          "contentSize": "16783 bytes",
-          "sha256": "9acc39c4fa1e4f78902df816275eef0a41fe8757ffae9cb03d2e183bbd443ffc"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/pemf-contraindications-database-v1.3.json",
+          "contentSize": "15362 bytes",
+          "sha256": "7638ed4b8fbd9cdf3d9cdd9d215d93a20fa8b68132b8e9b619ec57654ba7933c"
         },
         {
           "@type": "DataDownload",
-          "name": "pemf-contraindications-database-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/pemf-contraindications-database-v1.2.jsonl",
-          "contentSize": "14028 bytes",
-          "sha256": "a2629e468c25b6c7e3b43d8c33e9ff643518e65c9e757bfa6e4e4234b897604c"
+          "name": "pemf-contraindications-database-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/pemf-contraindications-database-v1.3.jsonl",
+          "contentSize": "12606 bytes",
+          "sha256": "405c51db492453885c33bf48a665151fff4c966263465e34421e9a0463d26f00"
         }
       ]
     },
@@ -203,9 +203,9 @@
       "@type": "Dataset",
       "@id": "https://www.holistixintl.com/pages/pemf-frequency-index",
       "url": "https://www.holistixintl.com/pages/pemf-frequency-index",
-      "name": "Pemf Frequency Index",
-      "identifier": "pemf-frequency-index-v1.2",
-      "version": "1.2",
+      "name": "PEMF Frequency Index",
+      "identifier": "pemf-frequency-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -213,27 +213,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "pemf-frequency-index-v1.2-csv",
+          "name": "pemf-frequency-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/pemf-frequency-index-v1.2.csv",
-          "contentSize": "17431 bytes",
-          "sha256": "bfe48bb2b08ad706d5bf698ed786a1f12f0586359c9cdefe1dc33a9ee3abb066"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/pemf-frequency-index-v1.3.csv",
+          "contentSize": "13273 bytes",
+          "sha256": "e25fa121d5b355343d37c3915c5491ffed4dcd729c66383af36e3ec12e3947c2"
         },
         {
           "@type": "DataDownload",
-          "name": "pemf-frequency-index-v1.2-json",
+          "name": "pemf-frequency-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/pemf-frequency-index-v1.2.json",
-          "contentSize": "26245 bytes",
-          "sha256": "4ec30a99588bd73de364801fc32c739989b2a00ecc6d33d1b1cc94fc33766a3e"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/pemf-frequency-index-v1.3.json",
+          "contentSize": "22140 bytes",
+          "sha256": "5cb05fe7f0e076fbb04ea9746ff3728331af27876462305272d6ad4af1bfe99d"
         },
         {
           "@type": "DataDownload",
-          "name": "pemf-frequency-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/pemf-frequency-index-v1.2.jsonl",
-          "contentSize": "23975 bytes",
-          "sha256": "16ece19ee305757a0a4a071c9ea69edb22201207e8deaf70c8115599e3a515b1"
+          "name": "pemf-frequency-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/pemf-frequency-index-v1.3.jsonl",
+          "contentSize": "19869 bytes",
+          "sha256": "a96c27654162a7a0511d4c2ac91e77dc8e79ccf7bd58ef660a6ee8ca52a15471"
         }
       ]
     },
@@ -242,8 +242,8 @@
       "@id": "https://www.holistixintl.com/pages/red-light-dose-index",
       "url": "https://www.holistixintl.com/pages/red-light-dose-index",
       "name": "Red Light Dose Index",
-      "identifier": "red-light-dose-index-v1.2",
-      "version": "1.2",
+      "identifier": "red-light-dose-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -251,27 +251,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "red-light-dose-index-v1.2-csv",
+          "name": "red-light-dose-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/red-light-dose-index-v1.2.csv",
-          "contentSize": "8338 bytes",
-          "sha256": "717b61f6e2e425b773167d66c39dd38fdba40fa826f531a849397d2ec9423b4a"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/red-light-dose-index-v1.3.csv",
+          "contentSize": "5771 bytes",
+          "sha256": "5392845fe6d14cb9dd2d36c4d8f90a5a6d71af9beb6eceda1d3c52fefb33276e"
         },
         {
           "@type": "DataDownload",
-          "name": "red-light-dose-index-v1.2-json",
+          "name": "red-light-dose-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/red-light-dose-index-v1.2.json",
-          "contentSize": "11529 bytes",
-          "sha256": "8fde7d8481dc188025eb8238cb6046ee1f1eff7382165511e281cdd5e73c25de"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/red-light-dose-index-v1.3.json",
+          "contentSize": "8983 bytes",
+          "sha256": "12d305db60b522a9acf6fb532ef7b54cab7fa901258272ef9407fd8d3766c1c9"
         },
         {
           "@type": "DataDownload",
-          "name": "red-light-dose-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/red-light-dose-index-v1.2.jsonl",
-          "contentSize": "10663 bytes",
-          "sha256": "426c6204eee8c139f46de9427b5cfb904ae9b36051a206ad7fcad375b144595c"
+          "name": "red-light-dose-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/red-light-dose-index-v1.3.jsonl",
+          "contentSize": "8116 bytes",
+          "sha256": "2108c928bb326adade7e3faa60f8040f89caf4d238d989e0fe9da34870e43370"
         }
       ]
     },
@@ -280,8 +280,8 @@
       "@id": "https://www.holistixintl.com/pages/terahertz-device-reference-index",
       "url": "https://www.holistixintl.com/pages/terahertz-device-reference-index",
       "name": "Terahertz Device Reference Index",
-      "identifier": "terahertz-device-reference-index-v1.2",
-      "version": "1.2",
+      "identifier": "terahertz-device-reference-index-v1.3",
+      "version": "1.3",
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.20978709"
       },
@@ -289,27 +289,27 @@
       "distribution": [
         {
           "@type": "DataDownload",
-          "name": "terahertz-device-reference-index-v1.2-csv",
+          "name": "terahertz-device-reference-index-v1.3-csv",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/terahertz-device-reference-index-v1.2.csv",
-          "contentSize": "13092 bytes",
-          "sha256": "0daeb5621d23022e6f247b4acea16b7d2cb271578a32261304b883478db11932"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/terahertz-device-reference-index-v1.3.csv",
+          "contentSize": "10469 bytes",
+          "sha256": "6d85a4af85529238bc1f9e694ab240ae77fbebb141bb9f330195147868f199cd"
         },
         {
           "@type": "DataDownload",
-          "name": "terahertz-device-reference-index-v1.2-json",
+          "name": "terahertz-device-reference-index-v1.3-json",
           "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.2/terahertz-device-reference-index-v1.2.json",
-          "contentSize": "21053 bytes",
-          "sha256": "a953c08187a6bbca9d9c86ee9698f242813ed353410108f936ee9ddd455c3ca0"
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/datasets/v1.3/terahertz-device-reference-index-v1.3.json",
+          "contentSize": "18451 bytes",
+          "sha256": "f0ce35e14713050352e947c4957c945ed1e431f3a7b56571cd59ae424e8db911"
         },
         {
           "@type": "DataDownload",
-          "name": "terahertz-device-reference-index-v1.2-jsonl",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.2/terahertz-device-reference-index-v1.2.jsonl",
-          "contentSize": "17702 bytes",
-          "sha256": "22ab077fb0ead1c306297ff161bb66980c79655ff8a52b9445455f65b2e59850"
+          "name": "terahertz-device-reference-index-v1.3-jsonl",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/data/jsonl/v1.3/terahertz-device-reference-index-v1.3.jsonl",
+          "contentSize": "15099 bytes",
+          "sha256": "44f9e23616fc9017659783d5bddcaeb52300f59536b6d037b6116631a1356020"
         }
       ]
     }

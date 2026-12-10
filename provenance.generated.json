@@ -1,15 +1,16 @@
 {
   "project": "Holistix Open Biohacking Data Project",
   "release": {
-    "project_version": "1.5.0",
-    "dataset_version": "1.2",
-    "status": "published",
-    "release_doi": "10.5281/zenodo.21862535",
-    "concept_doi": "10.5281/zenodo.20978709"
+    "project_version": "1.6.0-rc.1",
+    "dataset_version": "1.3",
+    "status": "release_candidate",
+    "release_doi": null,
+    "concept_doi": "10.5281/zenodo.20978709",
+    "archived_release_doi": "10.5281/zenodo.21862535"
   },
   "generation": {
     "deterministic": true,
-    "generated_by": "PowerShell build pipeline",
+    "generated_by": "Python and PowerShell release pipeline",
     "generated_artifact": "provenance.generated.json",
     "self_hash_excluded": true,
     "source_revision_embedded": false,
@@ -18,138 +19,306 @@
   "inputs": [
     {
       "path": "project_metadata.json",
-      "sha256": "8f0d07f54e9e8a9a2165c4c7d373cfcf71a7a0f9a0ee12836b2da9ad6109f800",
-      "bytes": 2374,
+      "sha256": "0389edbad42f229693163741052100f44871a345ee20d70d076509061ab3b682",
+      "bytes": 2572,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "datapackage.json",
-      "sha256": "339a5b8750d8362045c7f90dfd140321b8d6887164a5271f84d8844a99465207",
-      "bytes": 39201,
+      "sha256": "191127775325f489dc33c4130a0f4b4d19992f1c02ded0fe7f385c6311001dc9",
+      "bytes": 44806,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "project_identity.json",
-      "sha256": "a8f38fa648db4149f594f95607e0452c038ca67aff783be2384e77338821b06a",
-      "bytes": 1188,
+      "sha256": "f763d94afaf07e9f2b5794404f917ed3fa4ffaf4bbb5452040f6c91e251c083f",
+      "bytes": 1180,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "supersession_registry.json",
-      "sha256": "f4675670d149085ad96f15fc3cc38e7d91237461048cd18de66dd2d54bfae95b",
-      "bytes": 1107,
+      "sha256": "a6f6c4e73bf6801b48bbda285b708cd1f9330ca6fad337b415b62e253535e796",
+      "bytes": 1333,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "catalog.jsonld",
-      "sha256": "a66e346d30f6e66cf7146d7cdbd8ab83226c613aeb5b16df9509bd0d24dcd612",
-      "bytes": 15691,
+      "sha256": "bdb8ee4f75ea6fd44858801ec90a9c9e7acc7ab41d331670399218843da61ef7",
+      "bytes": 15717,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "ro-crate-metadata.json",
-      "sha256": "6c2ba4a85fcecf565abce026474544810f4d61c468f5986733487378dfe541f3",
-      "bytes": 28332,
+      "sha256": "6b8d3d1b4978584904922e882de26a26bd347dbdd05ab9018ad115fa1272a844",
+      "bytes": 34017,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "DATA_DICTIONARY.md",
-      "sha256": "3b4731268d62de4f7e175b28c84898864d27b563852e59440f5f3873aa49c1b8",
-      "bytes": 8433,
+      "sha256": "4a8055fa4d0198cc3789d03c5b61ec57d416baa4b3b81b4834390d5d8ffc586a",
+      "bytes": 8609,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "f053215d84626daecb82d16ac9e3129c8e42cadf7844c10dca160f594032e717",
-      "bytes": 2215,
+      "sha256": "7c215e7d8461b10d01e7c0d16dcf17b7a4f0f9f200d4e200ee532143a3b9c1f2",
+      "bytes": 2443,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "b6545df0ab0bb46f94dc7aa4c0a63c12046e31bc53e17a563b8db95108c5e909",
+      "bytes": 13273,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/master/dataset_manifest.json",
+      "sha256": "206bd1e88fcefc5069a750e1718ed5067b6111673bd70413e8f755fd5d38c292",
+      "bytes": 2426,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "methodology/scientific-audit.psv",
+      "sha256": "c509c5ed7033f2d561015acfdf4ab269152706db8299b69a6b64255e04374a8e",
+      "bytes": 23919,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "methodology/scientific-sources.psv",
+      "sha256": "df23c5d0ce4673f194d01275267f050b0474da69b972727226543b8d1fb7c93f",
+      "bytes": 6063,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "methodology/scientific-audit.generated.json",
+      "sha256": "e5c62126f2a86cf05e831ab2501730b66825c424c4fea6ecdcf79475405a850f",
+      "bytes": 85115,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "methodology/unresolved-scientific-issues.md",
+      "sha256": "a049139f4d59c8812629a0bb13f6a93beb91bde13b780083567cb184455ff784",
+      "bytes": 3029,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "corpus/v1.3/manifest.json",
+      "sha256": "27112c4eb8de87a5a7f3fa55cc5064df1c7181d1d8ee0862bd820d7713beee27",
+      "bytes": 838,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.csv",
+      "sha256": "e091fb437544254d49f65a383e6c1737417748dbac95ba6bfc3a5e286447436f",
+      "bytes": 14913,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.json",
+      "sha256": "f573b829946016e3361238c5e1908da3b0b870b8b87ea9529cf1c6dc5eb5a0e2",
+      "bytes": 23798,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/hydrogen-water-reference-index-v1.2.csv",
+      "sha256": "08148580b549d0b7dc2239c7bec7f8d7400b8a7e7ecb887ee273765a4ee3a922",
+      "bytes": 9694,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/hydrogen-water-reference-index-v1.2.json",
+      "sha256": "c761bc8e6b515923cb7ab5501b75b9496196b4c70b53fccf597e0dcec19ef4f1",
+      "bytes": 15280,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/infrared-therapy-reference-index-v1.2.csv",
+      "sha256": "247dc7cd4e3bd2c150ee0a978dd426425215ea237eff0029bc37e27dfaa9a9c8",
+      "bytes": 9922,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/infrared-therapy-reference-index-v1.2.json",
+      "sha256": "e7948e12bc5e94a1c32654cd7db02abc9cba2303c954e9ada13c169b221ccd58",
+      "bytes": 15522,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/negative-ion-safety-index-v1.2.csv",
+      "sha256": "67de4ff323f30c3223e30d460312c1f3b7b7a0b6d7aca78c1750bab4486f70a7",
+      "bytes": 16774,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/negative-ion-safety-index-v1.2.json",
+      "sha256": "cde415a408503d44e404f21eab765b62962f5a4f2894fa1c125e639836a7684c",
+      "bytes": 26096,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/pemf-contraindications-database-v1.2.csv",
+      "sha256": "ee30f7362bad537c840de5f22d814ec1494af81f7e24829ce830ab60fdd28952",
+      "bytes": 10516,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/pemf-contraindications-database-v1.2.json",
+      "sha256": "9acc39c4fa1e4f78902df816275eef0a41fe8757ffae9cb03d2e183bbd443ffc",
+      "bytes": 16783,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/pemf-frequency-index-v1.2.csv",
+      "sha256": "bfe48bb2b08ad706d5bf698ed786a1f12f0586359c9cdefe1dc33a9ee3abb066",
+      "bytes": 17431,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/pemf-frequency-index-v1.2.json",
+      "sha256": "4ec30a99588bd73de364801fc32c739989b2a00ecc6d33d1b1cc94fc33766a3e",
+      "bytes": 26245,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/red-light-dose-index-v1.2.csv",
+      "sha256": "717b61f6e2e425b773167d66c39dd38fdba40fa826f531a849397d2ec9423b4a",
+      "bytes": 8338,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/red-light-dose-index-v1.2.json",
+      "sha256": "8fde7d8481dc188025eb8238cb6046ee1f1eff7382165511e281cdd5e73c25de",
+      "bytes": 11529,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/terahertz-device-reference-index-v1.2.csv",
+      "sha256": "0daeb5621d23022e6f247b4acea16b7d2cb271578a32261304b883478db11932",
+      "bytes": 13092,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "data/datasets/v1.2/terahertz-device-reference-index-v1.2.json",
+      "sha256": "a953c08187a6bbca9d9c86ee9698f242813ed353410108f936ee9ddd455c3ca0",
+      "bytes": 21053,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     }
   ],
   "generators": [
     {
+      "path": "build/generate_scientific_release.py",
+      "sha256": "8a505bdd897905a5c501ffc6bb37e30fd5ad591af6df81d6cc33269579c95145",
+      "bytes": 14742,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "build/generate_checksums.py",
+      "sha256": "ecc039a031d136e9995ea18218fa39f5135001d8f14855008bea0b2e80f79758",
+      "bytes": 1641,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
       "path": "build/generate_interoperability.ps1",
-      "sha256": "050273771de413b9c4d237d45a803c62a31dd6d7a95f27319870ed97306bcd46",
-      "bytes": 14093,
+      "sha256": "219d7ee5155f3eab677187966c25433703d4363ce010e7123cd91594ad548a6e",
+      "bytes": 14992,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_catalog_jsonld.ps1",
-      "sha256": "cbd785c09f965d3250924d785a6a23ded2ee50d02c3170e879049f3f32b86875",
-      "bytes": 4100,
+      "sha256": "5c88bb6990d56947d7ee73c1572b0b828432480a4c5db9e8cc811aad8ac41686",
+      "bytes": 3789,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_ro_crate.ps1",
-      "sha256": "4e0fb81aae9f56c51331e67616ee39dc18b98a1687f1e60a81698ac5ef0ea55d",
-      "bytes": 2695,
+      "sha256": "c7f9a8432b76360f86acedda2840bc468283b030a4302598967e586730c1fab2",
+      "bytes": 2527,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_jsonl.ps1",
-      "sha256": "5948e7bc64b0636bc381d1d494d99ee3545645df356c1b51e9bfb0d19abf73e3",
-      "bytes": 1471,
+      "sha256": "37c70cec97cf9acacfeba8a6f369e5a463bacf331182d262c5fc308bffd2ed13",
+      "bytes": 1660,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_project_identity.ps1",
-      "sha256": "36821461fbb407725284bcc383f3f3cf830d0632db97644d722499dabd29b1dc",
-      "bytes": 2570,
+      "sha256": "60a34befeb7cd8a5f16d6ce465f1e4ec5707322901f3af58613122462ac6c981",
+      "bytes": 2612,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_supersession_registry.ps1",
-      "sha256": "e0f291e2f39e395b9c95ddfbd73075123299c9cf0a2c643cf69bf8f9086075e9",
-      "bytes": 2632,
+      "sha256": "98de5216215825abd6d1d1e437b6f854adce8e492a5b0eff52c0d7244d36d37d",
+      "bytes": 3056,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "build/generate_provenance.ps1",
+      "sha256": "045778f5f1e11c78cb11a2831c755498779bc4a68f8b06a2c2be5a7db04d387c",
+      "bytes": 5351,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "build/build_release.ps1",
+      "sha256": "bc7af733702a48d33cfb75f1ed1520ea0c3caf1eedb95a5770bacc37c2ceb771",
+      "bytes": 8270,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     }
   ],
   "jsonl_outputs": [
     {
-      "path": "data/jsonl/v1.2/blue-light-therapy-reference-index-v1.2.jsonl",
-      "sha256": "59f594ce16b70af309339630b54d55073b8ca0df3fca2216ec8162c5c37b3d40",
-      "bytes": 20151,
+      "path": "data/jsonl/v1.3/blue-light-therapy-reference-index-v1.3.jsonl",
+      "sha256": "b87a8fb2d5aaebe844474e4807ecd0f1a6cacd1ad45fdacd63f73d80a91a0e40",
+      "bytes": 16906,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/hydrogen-water-reference-index-v1.2.jsonl",
-      "sha256": "a656aa279515e0bcfb9ee60e6945252761630862dbedca7c57565f77e5d8948c",
-      "bytes": 12663,
+      "path": "data/jsonl/v1.3/hydrogen-water-reference-index-v1.3.jsonl",
+      "sha256": "2d0934cde184ca6ea21cbaec7e32e04025f106adb2c5f5c71c9f325ed08a36d2",
+      "bytes": 10488,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/infrared-therapy-reference-index-v1.2.jsonl",
-      "sha256": "84d68f920881fdf10082a50e797b24ad16ca25f10cdd07bd01ce1e896f6ce06f",
-      "bytes": 12901,
+      "path": "data/jsonl/v1.3/infrared-therapy-reference-index-v1.3.jsonl",
+      "sha256": "0593594568cdb73faa7c57996b9a4fc4ab31dbfb722412170f29686e2d6fcd8c",
+      "bytes": 10530,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/negative-ion-safety-index-v1.2.jsonl",
-      "sha256": "b5f9538adc13b2e68166cb1361d45bf5267a731881b8d852e30c4a23de41d27a",
-      "bytes": 22321,
+      "path": "data/jsonl/v1.3/negative-ion-safety-index-v1.3.jsonl",
+      "sha256": "d453e22b85a0a5feeaed6b34c2fd0a0797c7080f53af83fdf6029c34a7d497c0",
+      "bytes": 18470,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/pemf-contraindications-database-v1.2.jsonl",
-      "sha256": "a2629e468c25b6c7e3b43d8c33e9ff643518e65c9e757bfa6e4e4234b897604c",
-      "bytes": 14028,
+      "path": "data/jsonl/v1.3/pemf-contraindications-database-v1.3.jsonl",
+      "sha256": "405c51db492453885c33bf48a665151fff4c966263465e34421e9a0463d26f00",
+      "bytes": 12606,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/pemf-frequency-index-v1.2.jsonl",
-      "sha256": "16ece19ee305757a0a4a071c9ea69edb22201207e8deaf70c8115599e3a515b1",
-      "bytes": 23975,
+      "path": "data/jsonl/v1.3/pemf-frequency-index-v1.3.jsonl",
+      "sha256": "a96c27654162a7a0511d4c2ac91e77dc8e79ccf7bd58ef660a6ee8ca52a15471",
+      "bytes": 19869,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/red-light-dose-index-v1.2.jsonl",
-      "sha256": "426c6204eee8c139f46de9427b5cfb904ae9b36051a206ad7fcad375b144595c",
-      "bytes": 10663,
+      "path": "data/jsonl/v1.3/red-light-dose-index-v1.3.jsonl",
+      "sha256": "2108c928bb326adade7e3faa60f8040f89caf4d238d989e0fe9da34870e43370",
+      "bytes": 8116,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
-      "path": "data/jsonl/v1.2/terahertz-device-reference-index-v1.2.jsonl",
-      "sha256": "22ab077fb0ead1c306297ff161bb66980c79655ff8a52b9445455f65b2e59850",
-      "bytes": 17702,
+      "path": "data/jsonl/v1.3/terahertz-device-reference-index-v1.3.jsonl",
+      "sha256": "44f9e23616fc9017659783d5bddcaeb52300f59536b6d037b6116631a1356020",
+      "bytes": 15099,
+      "hash_normalization": "UTF-8 without BOM; LF line endings"
+    },
+    {
+      "path": "corpus/v1.3/documents.jsonl",
+      "sha256": "8c98cca6519684e2fe4f762895f206f07ffc5b68e1202ac9c6e34a2c8557806d",
+      "bytes": 76216,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     }
   ],
@@ -160,6 +329,6 @@
     "hashes_normalized_text_content": true,
     "avoids_self_referential_hashing": true,
     "avoids_unreleased_git_commit_binding": true,
-    "release_doi_matches_published_release": true
+    "unreleased_candidate_has_no_version_doi": true
   }
 }

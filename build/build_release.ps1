@@ -1,5 +1,6 @@
 param(
-    [string]$Root = (Split-Path -Parent $PSScriptRoot)
+    [string]$Root = (Split-Path -Parent $PSScriptRoot),
+    [string]$OutputRoot = (Join-Path $PSScriptRoot "generated")
 )
 
 $ErrorActionPreference = "Stop"
@@ -24,27 +25,17 @@ $releaseStatus = $identity.release.release_status
 $releaseDoi = $identity.release.release_doi
 $conceptDoi = $identity.release.concept_doi
 
-if ($projectVersion -ne "1.5.0") {
-    throw "Expected project version 1.5.0 but found $projectVersion"
+if ($projectVersion -cnotmatch '^\d+\.\d+\.\d+-rc\.\d+$' -or
+    $datasetVersion -cnotmatch '^\d+\.\d+$' -or
+    $package.version -cne $projectVersion -or $package.dataset_version -cne $datasetVersion -or
+    $releaseStatus -cne "release_candidate" -or $package.release_status -cne $releaseStatus -or
+    $null -ne $releaseDoi -or $null -ne $package.identifiers.release_doi) {
+    throw "The package and identity must describe the same unreleased candidate."
 }
 
-if ($datasetVersion -ne "1.2") {
-    throw "Expected canonical dataset version 1.2 but found $datasetVersion"
-}
-
-if ($releaseStatus -ne "published") {
-    throw "Expected release status published but found $releaseStatus"
-}
-
-if ($releaseDoi -ne "10.5281/zenodo.21862535") {
-    throw "Published v1.5 release DOI must equal 10.5281/zenodo.21862535."
-}
-
-$stageRoot = Join-Path $Root "build\generated"
-$stage = Join-Path $stageRoot "v1.5.0"
-
-if (Test-Path $stageRoot) {
-    Remove-Item $stageRoot -Recurse -Force
+$stage = Join-Path $OutputRoot "v$projectVersion"
+if ((Test-Path -LiteralPath $stage) -and (Get-ChildItem -LiteralPath $stage -Force | Select-Object -First 1)) {
+    throw "Release stage must be empty: $stage. Supply another -OutputRoot."
 }
 
 New-Item -ItemType Directory -Force -Path $stage | Out-Null
@@ -56,6 +47,8 @@ $textExtensions = @(
     ".csv",
     ".md",
     ".txt",
+    ".psv",
+    ".py",
     ".cff",
     ".ps1",
     ".yml",
@@ -103,7 +96,7 @@ function Copy-CanonicalFolder {
     }
 
     Get-ChildItem $sourceFolder -Recurse -File | ForEach-Object {
-        $relativePath = $_.FullName.Substring($sourceFolder.Length).TrimStart("\")
+        $relativePath = [IO.Path]::GetRelativePath($sourceFolder, $_.FullName)
         $destination = Join-Path (Join-Path $stage $RelativeFolder) $relativePath
 
         Copy-CanonicalFile -Source $_.FullName -Destination $destination
@@ -114,8 +107,14 @@ $coreFiles = @(
     "README.md",
     "CHANGELOG.md",
     "RELEASE_NOTES_v1.5.md",
+    "RELEASE_NOTES_v1.6.0-rc.1.md",
     "LICENSE_DATA.txt",
+    "LICENSE",
     "CITATION.cff",
+    "CHECKSUMS-SHA256.txt",
+    "DATASETS.md",
+    "RAW_LINKS.md",
+    "PROVENANCE.md",
     "DEPLOYMENT_CHECKLIST.md",
     "VALIDATION_SUMMARY.txt",
     "WEBSITE_PUBLICATION_MAP.md",
@@ -149,6 +148,7 @@ foreach ($file in $coreFiles) {
 
 $folders = @(
     "data",
+    "corpus",
     "schemas",
     "methodology"
 )
@@ -158,6 +158,9 @@ foreach ($folder in $folders) {
 }
 
 $toolingFiles = @(
+    "build/build_release.ps1",
+    "build/generate_scientific_release.py",
+    "build/generate_checksums.py",
     "build/generate_interoperability.ps1",
     "build/generate_catalog_jsonld.ps1",
     "build/generate_ro_crate.ps1",
@@ -170,13 +173,26 @@ $toolingFiles = @(
 
 foreach ($file in $toolingFiles) {
     $source = Join-Path $Root $file
-    $destination = Join-Path $stage ("tooling/" + $file)
+    $destination = Join-Path $stage $file
 
     if (-not (Test-Path $source)) {
         throw "Required tooling file missing: $file"
     }
 
     Copy-CanonicalFile -Source $source -Destination $destination
+}
+
+foreach ($line in (Get-Content (Join-Path $stage "CHECKSUMS-SHA256.txt"))) {
+    if ($line -cnotmatch '^([a-f0-9]{64})  ([a-zA-Z0-9_./-]+)$') {
+        throw "Invalid candidate checksum line: $line"
+    }
+    $expectedHash = $Matches[1]
+    $relative = $Matches[2]
+    if ([IO.Path]::IsPathRooted($relative) -or $relative.Split("/") -contains "..") {
+        throw "Unsafe staged checksum path: $relative"
+    }
+    $actualHash = (Get-FileHash -LiteralPath (Join-Path $stage $relative) -Algorithm SHA256).Hash
+    if ($actualHash -ine $expectedHash) { throw "Staged checksum mismatch: $relative" }
 }
 
 $jsonErrors = @()
@@ -240,11 +256,12 @@ $hashLines = Get-ChildItem $stage -Recurse -File |
         $_.Name -ne "BUILD_MANIFEST_SHA256.txt"
     } |
     ForEach-Object {
-        $relative = $_.FullName.Substring($stage.Length).TrimStart("\").Replace("\", "/")
+        $relative = [IO.Path]::GetRelativePath($stage, $_.FullName).Replace("\", "/")
         $hash = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
-        "$hash  $relative"
+        [pscustomobject]@{path = $relative; hash = $hash}
     } |
-    Sort-Object
+    Sort-Object path |
+    ForEach-Object { "$($_.hash)  $($_.path)" }
 
 $manifestOut = Join-Path $stage "BUILD_MANIFEST_SHA256.txt"
 
@@ -259,7 +276,7 @@ $packageFileCount = (
 ).Count
 
 Write-Host ""
-Write-Host "V1.5 RELEASE BUILD PASSED"
+Write-Host "RELEASE CANDIDATE BUILD PASSED"
 Write-Host "-------------------------------"
 Write-Host "Project version:" $projectVersion
 Write-Host "Dataset version:" $datasetVersion

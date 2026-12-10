@@ -11,7 +11,9 @@ Project page: https://www.holistixintl.com/pages/open-biohacking-data-index
 
 ## Current Version Context
 
-Canonical dataset version: **v1.2**
+Release candidate **v1.6.0-rc.1** contains candidate canonical dataset **v1.3**. Its version DOI is pending publication.
+
+Published project v1.5.0 contains dataset **v1.2**.
 
 Current project release: **v1.5.0**
 

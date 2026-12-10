@@ -9,6 +9,10 @@ Maintainer: Holistix International
 Repository: https://github.com/holistixintlsite-commits/open-biohacking-data
 Project page: https://www.holistixintl.com/pages/open-biohacking-data-index
 
+## v1.3 candidate provenance
+
+Use the [review method](methodology/scientific-remediation.md), [record ledger](methodology/scientific-audit.generated.json), and [generated provenance](provenance.generated.json) for project v1.6.0-rc.1 and the v1.3 dataset release candidate. The historical v1.2 workflow is described below.
+
 ## Purpose
 
 This provenance statement explains how the Holistix Open Biohacking Data Project is maintained, how dataset rows should be interpreted, what source categories are used, and what the project is not intended to do.

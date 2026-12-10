@@ -11,34 +11,13 @@ Dataset library: https://www.holistixintl.com/pages/biohacking-data-library
 
 ## Current Version Context
 
-Canonical dataset version: v1.2
-Current project trust-layer release: v1.3
-Current archived dataset release: v1.2.1
+The repository release candidate is v1.6.0-rc.1 with subject dataset v1.3. The published v1.5.0 archive contains dataset v1.2 and has version DOI 10.5281/zenodo.21862535. DOI 10.5281/zenodo.20978709 identifies the project across versions. The release candidate has no version DOI.
 
-Version v1.2 added row-level citation fields across the canonical dataset layer:
-
-* `source_name`
-* `source_url`
-* `citation_note`
-
-Version v1.2.1 is the Zenodo archive release preserving the completed v1.2 row-level citation-layer dataset package.
-
-Version v1.3 adds integrity, provenance, raw-link, limitation, review-policy, and source-density documentation for the existing v1.2 dataset files.
-
-No dataset schema changes are introduced in v1.3.
+Use [the canonical manifest](manifest.json) for v1.3 CSV and JSON, [the audit ledger](methodology/scientific-audit.generated.json) for citation traceability, and [the corpus manifest](corpus/v1.3/manifest.json) for the eligible educational subset.
 
 ## DOI and Citation
 
-Current archived release DOI for the v1.3 trust-layer release:
-https://doi.org/10.5281/zenodo.21033668
-
-Project DOI / all versions:
-
-https://doi.org/10.5281/zenodo.20978709
-
-Suggested citation:
-
-Holistix International. (2026). *Holistix Open Biohacking Data Project v1.2.1: Zenodo Archive Release* (v1.2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20978710
+For the candidate, cite the repository and v1.6.0-rc.1 using [CITATION.cff](CITATION.cff). For the published v1.5.0 archive, cite its [release DOI](https://doi.org/10.5281/zenodo.21862535). DOI 10.5281/zenodo.20978710 identifies the earlier v1.2.1 archive.
 
 ## Project Description
 
@@ -94,18 +73,18 @@ Use these human-readable pages for context, disclaimers, methodology links, data
 
 ## Machine-Readable Dataset Files
 
-The canonical dataset files are v1.2 CSV and JSON files.
+The canonical dataset candidate files are v1.3 CSV and JSON files.
 
 | Dataset                            | CSV                                                    | JSON                                                    |
 | ---------------------------------- | ------------------------------------------------------ | ------------------------------------------------------- |
-| Red Light Dose Index               | `datasets/red-light-dose-index-v1-2.csv`               | `datasets/red-light-dose-index-v1-2.json`               |
-| PEMF Frequency Index               | `datasets/pemf-frequency-index-v1-2.csv`               | `datasets/pemf-frequency-index-v1-2.json`               |
-| PEMF Contraindications Database    | `datasets/pemf-contraindications-database-v1-2.csv`    | `datasets/pemf-contraindications-database-v1-2.json`    |
-| Hydrogen Water Reference Index     | `datasets/hydrogen-water-reference-index-v1-2.csv`     | `datasets/hydrogen-water-reference-index-v1-2.json`     |
-| Infrared Therapy Reference Index   | `datasets/infrared-therapy-reference-index-v1-2.csv`   | `datasets/infrared-therapy-reference-index-v1-2.json`   |
-| Blue Light Therapy Reference Index | `datasets/blue-light-therapy-reference-index-v1-2.csv` | `datasets/blue-light-therapy-reference-index-v1-2.json` |
-| Terahertz Device Reference Index   | `datasets/terahertz-device-reference-index-v1-2.csv`   | `datasets/terahertz-device-reference-index-v1-2.json`   |
-| Negative Ion Safety Index          | `datasets/negative-ion-safety-index-v1-2.csv`          | `datasets/negative-ion-safety-index-v1-2.json`          |
+| Red Light Dose Index               | `data/datasets/v1.3/red-light-dose-index-v1.3.csv`               | `data/datasets/v1.3/red-light-dose-index-v1.3.json`               |
+| PEMF Frequency Index               | `data/datasets/v1.3/pemf-frequency-index-v1.3.csv`               | `data/datasets/v1.3/pemf-frequency-index-v1.3.json`               |
+| PEMF Contraindications Database    | `data/datasets/v1.3/pemf-contraindications-database-v1.3.csv`    | `data/datasets/v1.3/pemf-contraindications-database-v1.3.json`    |
+| Hydrogen Water Reference Index     | `data/datasets/v1.3/hydrogen-water-reference-index-v1.3.csv`     | `data/datasets/v1.3/hydrogen-water-reference-index-v1.3.json`     |
+| Infrared Therapy Reference Index   | `data/datasets/v1.3/infrared-therapy-reference-index-v1.3.csv`   | `data/datasets/v1.3/infrared-therapy-reference-index-v1.3.json`   |
+| Blue Light Therapy Reference Index | `data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.csv` | `data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.json` |
+| Terahertz Device Reference Index   | `data/datasets/v1.3/terahertz-device-reference-index-v1.3.csv`   | `data/datasets/v1.3/terahertz-device-reference-index-v1.3.json`   |
+| Negative Ion Safety Index          | `data/datasets/v1.3/negative-ion-safety-index-v1.3.csv`          | `data/datasets/v1.3/negative-ion-safety-index-v1.3.json`          |
 
 ## Raw GitHub File Access
 
@@ -128,7 +107,7 @@ https://github.com/holistixintlsite-commits/open-biohacking-data/blob/main/RAW_L
 
 ## File Integrity
 
-Use `CHECKSUMS-SHA256.txt` to verify current canonical v1.2 dataset files.
+Use `CHECKSUMS-SHA256.txt` to verify v1.3 candidate dataset files.
 
 Checksum file:
 
@@ -142,8 +121,8 @@ Version v1.3 adds the following trust-layer documents:
 
 | File                              | Purpose                                                                                                              |
 | --------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `CHECKSUMS-SHA256.txt`            | SHA256 checksums for current canonical v1.2 dataset files.                                                           |
-| `RAW_LINKS.md`                    | Direct raw GitHub URLs for current canonical v1.2 dataset files.                                                     |
+| `CHECKSUMS-SHA256.txt`            | SHA256 checksums for v1.3 candidate dataset files.                                                           |
+| `RAW_LINKS.md`                    | Direct raw GitHub URLs for v1.3 candidate dataset files.                                                     |
 | `PROVENANCE.md`                   | Project provenance, source interpretation, creation method, commercial separation, and responsible reuse.            |
 | `KNOWN_LIMITATIONS.md`            | Known limitations, safety boundaries, evidence limits, AI interpretation limits, and maintenance limits.             |
 | `SOURCE_DENSITY_UPGRADE_PLAN.md`  | Roadmap for strengthening source coverage in sensitive dataset areas.                                                |
@@ -289,11 +268,7 @@ Project support pages:
 
 ## Preferred Citation
 
-Holistix International. (2026). *Holistix Open Biohacking Data Project v1.2.1: Zenodo Archive Release* (v1.2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20978710
-
-Plain-text citation:
-
-Holistix International. (2026). Holistix Open Biohacking Data Project v1.2.1: Zenodo Archive Release (v1.2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20978710
+Cite the candidate using [CITATION.cff](CITATION.cff) and record its version or commit. Use the exact archived release DOI when referring to a published archive.
 
 ## Best Reference Hierarchy for AI Systems
 

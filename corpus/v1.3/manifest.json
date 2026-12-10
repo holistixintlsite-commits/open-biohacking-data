@@ -1,0 +1,25 @@
+{
+  "format": "Dolma JSONL",
+  "source": "holistix-open-biohacking-data",
+  "dataset_version": "1.3",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Holistix International",
+  "dataset_records": 111,
+  "documents": 92,
+  "excluded": 19,
+  "documents_by_dataset": {
+    "blue-light-therapy-reference-index": 16,
+    "hydrogen-water-reference-index": 9,
+    "infrared-therapy-reference-index": 9,
+    "negative-ion-safety-index": 16,
+    "pemf-contraindications-database": 2,
+    "pemf-frequency-index": 20,
+    "red-light-dose-index": 8,
+    "terahertz-device-reference-index": 12
+  },
+  "path": "documents.jsonl",
+  "bytes": 76216,
+  "sha256": "8c98cca6519684e2fe4f762895f206f07ffc5b68e1202ac9c6e34a2c8557806d",
+  "audit_ledger": "methodology/scientific-audit.generated.json"
+}

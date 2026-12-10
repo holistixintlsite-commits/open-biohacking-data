@@ -8,7 +8,7 @@ $canonicalPath = Join-Path $Root "project_metadata.json"
 $packagePath = Join-Path $Root "datapackage.json"
 $outputPath = Join-Path $Root "project_identity.json"
 
-$canonical = Get-Content $canonicalPath -Raw | ConvertFrom-Json
+$canonical = Get-Content $canonicalPath -Raw | ConvertFrom-Json -DateKind String
 $package = Get-Content $packagePath -Raw | ConvertFrom-Json
 
 $identity = [ordered]@{
@@ -54,7 +54,7 @@ $identity = [ordered]@{
 $json = $identity | ConvertTo-Json -Depth 100
 [System.IO.File]::WriteAllText(
     $outputPath,
-    $json + "`n",
+    $json.ReplaceLineEndings("`n") + "`n",
     [System.Text.UTF8Encoding]::new($false)
 )
 

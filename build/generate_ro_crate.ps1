@@ -50,7 +50,6 @@ $graph.Add(
         version = $package.version
         identifier = $package.id
         url = $package.homepage
-        datePublished = "2026-08-09"
         license = [ordered]@{
             "@id" = "https://creativecommons.org/licenses/by/4.0/"
         }
@@ -62,15 +61,9 @@ $graph.Add(
 # File / Dataset entities
 foreach ($resource in ($package.resources | Sort-Object path)) {
 
-    $types = @("File")
-
-    if ($resource.role -eq "canonical-subject-dataset") {
-        $types += "Dataset"
-    }
-
     $entity = [ordered]@{
         "@id" = $resource.path
-        "@type" = $types
+        "@type" = "File"
         name = $resource.name
         encodingFormat = $resource.mediatype
         contentSize = "$($resource.bytes) bytes"
@@ -93,16 +86,13 @@ $crate = [ordered]@{
     "@graph" = @($graph)
 }
 
-$crate |
-    ConvertTo-Json -Depth 100 |
-    Set-Content $outputPath -Encoding utf8
+[IO.File]::WriteAllText($outputPath, (($crate | ConvertTo-Json -Depth 100).ReplaceLineEndings("`n") + "`n"))
 
 Write-Host ""
 Write-Host "RO-CRATE GENERATION PASSED"
 Write-Host "--------------------------"
 Write-Host "RO-Crate specification: 1.2"
 Write-Host "Project version:" $package.version
-Write-Host "Date published: 2026-08-09"
 Write-Host "Resources:" $package.resources.Count
 Write-Host "Graph entities:" $graph.Count
 Write-Host "RO-Crate:" $outputPath

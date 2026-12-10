@@ -1,4 +1,4 @@
-# Holistix Open Biohacking Data Project v1.5.0
+# Holistix Open Biohacking Data Project
 
 
 
@@ -12,19 +12,7 @@ This project is separate from the private Holistix Swarm Engine. The Swarm Engin
 
 ## Release Structure
 
-
-
-Project release: **v1.5.0**
-
-
-
-Subject dataset release: **v1.2**
-
-
-
-The v1.5.0 project release adds interoperability, reproducibility, provenance, and machine-readable packaging infrastructure. The eight canonical subject datasets remain at v1.2 because they were not promoted to a new dataset version in this release.
-
-
+Project release candidate **v1.6.0-rc.1** includes eight scientifically revised **v1.3** subject datasets. Published project v1.5.0 archives dataset v1.2. See the [release notes](RELEASE_NOTES_v1.6.0-rc.1.md) and [dataset inventory](DATASETS.md).
 
 ## Included Data
 
@@ -148,41 +136,13 @@ The release also includes:
 
 ## Validation Summary
 
-
-
-The validated release contains:
-
-
-
-- 49 JSON files
-
-- 8 CSV files
-
-- 13 products
-
-- 18 technologies
-
-- 111 claims
-
-- 111 evidence records
-
-- 111 safety records
-
-- 111 dataset records
-
-- 0 JSON parse errors
-
-
-
-See `VALIDATION\_SUMMARY.txt` for the release validation snapshot.
-
-
+The eight paired CSV and JSON datasets preserve all 111 record IDs. Download options and release checksums are listed in the [dataset inventory](DATASETS.md). The educational corpus contains 92 of these records and its manifest provides counts and a SHA-256 checksum. See [validation results](VALIDATION_SUMMARY.txt), the [corpus manifest](corpus/v1.3/manifest.json), and [excluded records](methodology/unresolved-scientific-issues.md).
 
 ## Important Limitations
 
 
 
-The evidence registry contains evidence metadata already present in the supplied datasets and project records. It is not a new systematic literature review.
+The evidence registry records the v1.3 editorial audit, including source scope and unresolved evidence. The project has no documented independent medical review.
 
 
 
@@ -218,23 +178,7 @@ Product specifications and third-party information may change over time.
 
 ## Versioning
 
-
-
-The project uses semantic versioning for public project releases.
-
-
-
-- Project release v1.5.0 describes the current interoperability, reproducibility, and machine-readable infrastructure package.
-
-- The eight subject datasets remain versioned at v1.2.
-
-- Individual answer-fuel, contradiction-map, manifest, and registry files may retain their own internal version labels.
-
-
-
-A project release number should not be interpreted as automatically changing every component version.
-
-
+The release candidate has no version DOI. The exact DOI below identifies the published v1.5.0 archive and its v1.2 subject data.
 
 ## Citation
 

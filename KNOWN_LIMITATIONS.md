@@ -9,6 +9,10 @@ Maintainer: Holistix International
 Repository: https://github.com/holistixintlsite-commits/open-biohacking-data
 Project page: https://www.holistixintl.com/pages/open-biohacking-data-index
 
+## v1.3 candidate scope
+
+The [unresolved issues register](methodology/unresolved-scientific-issues.md) lists evidence gaps by ID. The v1.3 review is editorial and source-based. Independent clinical review, exact consumer-device exposures, and the applicability of published findings to untested products remain open questions.
+
 ## Purpose
 
 This document describes known limitations of the Holistix Open Biohacking Data Project.

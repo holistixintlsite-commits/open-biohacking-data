@@ -1,73 +1,84 @@
-# Holistix Open Biohacking Data Project
-
-# SHA256 Checksums
-
-Project: Holistix Open Biohacking Data Project
-Dataset version: v1.2
-Project release: v1.3
-Checksum algorithm: SHA256
-Generated from: GitHub dataset files in /datasets/
-Generated for: current canonical v1.2 CSV and JSON dataset files
-
-## Purpose
-
-This file provides SHA256 checksums for the current canonical v1.2 dataset files in the Holistix Open Biohacking Data Project.
-
-Checksums allow users, researchers, developers, auditors, AI systems, and data tools to verify that downloaded dataset files match the released files and have not been silently altered, corrupted, or replaced.
-
-## Versioning Note
-
-The dataset files listed below remain v1.2 files.
-
-Project release v1.3 adds integrity, provenance, raw-link, limitation, and review-policy documentation. No dataset schema changes are introduced in v1.3.
-
-## Current Canonical v1.2 Dataset Checksums
-
-```text
-blue-light-therapy-reference-index-v1-2.csv  E091FB437544254D49F65A383E6C1737417748DBAC95BA6BFC3A5E286447436F
-blue-light-therapy-reference-index-v1-2.json  F573B829946016E3361238C5E1908DA3B0B870B8B87EA9529CF1C6DC5EB5A0E2
-hydrogen-water-reference-index-v1-2.csv  08148580B549D0B7DC2239C7BEC7F8D7400B8A7E7ECB887EE273765A4EE3A922
-hydrogen-water-reference-index-v1-2.json  C761BC8E6B515923CB7AB5501B75B9496196B4C70B53FCCF597E0DCEC19EF4F1
-infrared-therapy-reference-index-v1-2.csv  247DC7CD4E3BD2C150EE0A978DD426425215EA237EFF0029BC37E27DFAA9A9C8
-infrared-therapy-reference-index-v1-2.json  E7948E12BC5E94A1C32654CD7DB02ABC9CBA2303C954E9ADA13C169B221CCD58
-negative-ion-safety-index-v1-2.csv  67DE4FF323F30C3223E30D460312C1F3B7B7A0B6D7ACA78C1750BAB4486F70A7
-negative-ion-safety-index-v1-2.json  CDE415A408503D44E404F21EAB765B62962F5A4F2894FA1C125E639836A7684C
-pemf-contraindications-database-v1-2.csv  6709A9172629147FE787454D5E7D4D4E7C927014577A80F5F51940E9746B4C61
-pemf-contraindications-database-v1-2.json  9ACC39C4FA1E4F78902DF816275EEF0A41FE8757FFAE9CB03D2E183BBD443FFC
-pemf-frequency-index-v1-2.csv  BFE48BB2B08AD706D5BF698ED786A1F12F0586359C9CDEFE1DC33A9EE3ABB066
-pemf-frequency-index-v1-2.json  4EC30A99588BD73DE364801FC32C739989B2A00ECC6D33D1B1CC94FC33766A3E
-red-light-dose-index-v1-2.csv  717B61F6E2E425B773167D66C39DD38FDBA40FA826F531A849397D2EC9423B4A
-red-light-dose-index-v1-2.json  8FDE7D8481DC188025EB8238CB6046EE1F1EFF7382165511E281CDD5E73C25DE
-terahertz-device-reference-index-v1-2.csv  0DAEB5621D23022E6F247B4ACEA16B7D2CB271578A32261304B883478DB11932
-terahertz-device-reference-index-v1-2.json  A953C08187A6BBCA9D9C86EE9698F242813ED353410108F936EE9DDD455C3CA0
-```
-
-## Verification Instructions
-
-To verify a file on Windows PowerShell, run:
-
-```powershell
-Get-FileHash .\datasets\filename.csv -Algorithm SHA256
-```
-
-Replace `filename.csv` with the dataset file name being checked.
-
-The returned SHA256 hash should match the corresponding value listed in this file.
-
-## Scope
-
-This checksum file covers the current canonical v1.2 CSV and JSON dataset files only.
-
-Older v1.1 files may remain in the repository for historical reference, but they are not part of the current canonical checksum list for the v1.3 trust-layer release.
-
-## Educational and Citation Note
-
-The Holistix Open Biohacking Data Project is for educational and informational use only. These datasets are not medical advice, treatment guidance, clinical protocols, dosing instructions, disease-prevention guidance, or proof of product efficacy.
-
-For the archived v1.2.1 release, use:
-
-https://doi.org/10.5281/zenodo.20978710
-
-For the overall project and all versions, use:
-
-https://doi.org/10.5281/zenodo.20978709
+b7c15b4cc693ce97abbc2b8d3e78a1df0ef0eb26fbcb6dc66ad74fcf95a014a8  CITATION.cff
+4a8055fa4d0198cc3789d03c5b61ec57d416baa4b3b81b4834390d5d8ffc586a  DATA_DICTIONARY.md
+bdb8ee4f75ea6fd44858801ec90a9c9e7acc7ab41d331670399218843da61ef7  catalog.jsonld
+8c98cca6519684e2fe4f762895f206f07ffc5b68e1202ac9c6e34a2c8557806d  corpus/v1.3/documents.jsonl
+27112c4eb8de87a5a7f3fa55cc5064df1c7181d1d8ee0862bd820d7713beee27  corpus/v1.3/manifest.json
+19eceaaed6c1496d5f0b7c924c57d31e9f5d78be6df641a752e28676df740d84  data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.csv
+beb7205feed2e705b8b755c00a03194b4d11ee06d7ad59cd09ce869a767ba661  data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.json
+0274a6a4d5e639fc979b3e3ea5d399fad79d37aaf23dd3266794ddac47aab283  data/datasets/v1.3/hydrogen-water-reference-index-v1.3.csv
+b87b1c27eb6c1102edaaef35021db491fc7d2523958221a4624c1ed9d4926fea  data/datasets/v1.3/hydrogen-water-reference-index-v1.3.json
+6a25668f0068d20746e0ddc5bc8ff447a5dc78d31f5cb8d003e5b559a28a6e8c  data/datasets/v1.3/infrared-therapy-reference-index-v1.3.csv
+bae8f8072f8227976f0c3690edfac1feb46766fee40b7c149db5f202510f4586  data/datasets/v1.3/infrared-therapy-reference-index-v1.3.json
+478812c5cad4766c82cbb0a592bbafa339be4a643329e76f8f91fbc5bc13fb4f  data/datasets/v1.3/negative-ion-safety-index-v1.3.csv
+2c59a8027904fa87bb345c39e2c209793eee3969b79b4c3d85968f8321dcbb2b  data/datasets/v1.3/negative-ion-safety-index-v1.3.json
+16a9422d8acd83928963077e06b1aec2692acb18e866dceb0a87cccc654d7a89  data/datasets/v1.3/pemf-contraindications-database-v1.3.csv
+7638ed4b8fbd9cdf3d9cdd9d215d93a20fa8b68132b8e9b619ec57654ba7933c  data/datasets/v1.3/pemf-contraindications-database-v1.3.json
+e25fa121d5b355343d37c3915c5491ffed4dcd729c66383af36e3ec12e3947c2  data/datasets/v1.3/pemf-frequency-index-v1.3.csv
+5cb05fe7f0e076fbb04ea9746ff3728331af27876462305272d6ad4af1bfe99d  data/datasets/v1.3/pemf-frequency-index-v1.3.json
+5392845fe6d14cb9dd2d36c4d8f90a5a6d71af9beb6eceda1d3c52fefb33276e  data/datasets/v1.3/red-light-dose-index-v1.3.csv
+12d305db60b522a9acf6fb532ef7b54cab7fa901258272ef9407fd8d3766c1c9  data/datasets/v1.3/red-light-dose-index-v1.3.json
+6d85a4af85529238bc1f9e694ab240ae77fbebb141bb9f330195147868f199cd  data/datasets/v1.3/terahertz-device-reference-index-v1.3.csv
+f0ce35e14713050352e947c4957c945ed1e431f3a7b56571cd59ae424e8db911  data/datasets/v1.3/terahertz-device-reference-index-v1.3.json
+b87a8fb2d5aaebe844474e4807ecd0f1a6cacd1ad45fdacd63f73d80a91a0e40  data/jsonl/v1.3/blue-light-therapy-reference-index-v1.3.jsonl
+2d0934cde184ca6ea21cbaec7e32e04025f106adb2c5f5c71c9f325ed08a36d2  data/jsonl/v1.3/hydrogen-water-reference-index-v1.3.jsonl
+0593594568cdb73faa7c57996b9a4fc4ab31dbfb722412170f29686e2d6fcd8c  data/jsonl/v1.3/infrared-therapy-reference-index-v1.3.jsonl
+d453e22b85a0a5feeaed6b34c2fd0a0797c7080f53af83fdf6029c34a7d497c0  data/jsonl/v1.3/negative-ion-safety-index-v1.3.jsonl
+405c51db492453885c33bf48a665151fff4c966263465e34421e9a0463d26f00  data/jsonl/v1.3/pemf-contraindications-database-v1.3.jsonl
+a96c27654162a7a0511d4c2ac91e77dc8e79ccf7bd58ef660a6ee8ca52a15471  data/jsonl/v1.3/pemf-frequency-index-v1.3.jsonl
+2108c928bb326adade7e3faa60f8040f89caf4d238d989e0fe9da34870e43370  data/jsonl/v1.3/red-light-dose-index-v1.3.jsonl
+44f9e23616fc9017659783d5bddcaeb52300f59536b6d037b6116631a1356020  data/jsonl/v1.3/terahertz-device-reference-index-v1.3.jsonl
+2b3891d3dd5071a5b33970e6a83a21929a24b13d6fc71c737bb414b9fdf52751  data/master/all_dataset_records.json
+256487acc7a6ec8c54cb24af43d996c386161959babcaf4be6f2be9802041945  data/master/answer-fuel-hydrogen-water-ppb-v1.json
+5618584fdd916e61314eaaaf8dbd57332adf5734cf7bac3d6cafd03fd1f392f2  data/master/answer-fuel-near-infrared-v1.json
+050ec040340a10657bc48dce51404f5a33d38b418cf39b3be882ebe1a35f24c6  data/master/answer-fuel-pemf-frequency-v1.json
+dc70a31f2872d689bfa590b247b0f48ec84c89f8bdaa9f4992e3b6f84ad2e912  data/master/answer-fuel-red-light-dose-v1.json
+6e3d91286585bd0f4002acd8fbb3e80eaf5c11c4905557abc6dc9c1b441f180c  data/master/answer-fuel-terahertz-safety-v1.json
+f482735ace41e858293abe387f8d8c90472fc1a7c4e05345fcb46da61cf2587a  data/master/canonical_urls.json
+843d4d0086586c1f348793eefb6bb30a61da516100d5c83a0c750e28a28a922f  data/master/claim-boundary-registry-v1.json
+34be671276fcdf0d19c7058925f0c70a09bc35fb71b7fa68cb7c92ab5651b45d  data/master/claims_registry.json
+fd835e17a5ca7e3a1b6d82a9475e92af2a4446a4bd4f31df43de5276124adf0d  data/master/commercial_policies.json
+b7cbd8bff101650e66937320a01b09bde3eb603bdfcd9bde9513a44b0a4b2007  data/master/content_registry.json
+801021f1c3d1c858cfc05ddf9db4ce880ce44dda65105b3eb9630d055a67f760  data/master/contradiction-map-pemf-frequency-v1.json
+1f581e765beef19082ba150f2bbc2c8d9f860d9b764fab8097de0e1ce82591ca  data/master/contradiction-map-red-light-dose-v1.json
+206bd1e88fcefc5069a750e1718ed5067b6111673bd70413e8f755fd5d38c292  data/master/dataset_manifest.json
+3f8cef76db51bfb2e58c84811a27019fc007ba6d5c52c7aba9050b9999adeb7b  data/master/evidence_registry.json
+a0769cfabca1399846c669484a3ac77ab77dfc482b648c3edeaf9bd421a0acee  data/master/holistix-ai-answer-manifest-v1.4.json
+cbda6d9689ad5a953dd93897fda04e4362fb8d90ba014a971ead3e70911bf614  data/master/product_specifications.json
+9b64a6fa91169241f5d70ea467e2a40848e04835df2eb45d11f388b70e08e619  data/master/product_technology_relationships.json
+41a7b59c505fb4f07a7b0606c772812459a026f1add620e615719c2da5bf9b60  data/master/products.json
+ddfcbc9dccec86947292408f66238cd412bcc33ac18d5edc16a9b54eaab7d2c8  data/master/project.json
+50f4ca8ac967d5606018e895740321d269948154cea0e9828b31c42a7d127a23  data/master/safety_registry.json
+c9fae381ecf75c6ca90fc93f3eecef9655381fbf231f900798b74627470f2b96  data/master/sources_registry.json
+7431c65b64cf8e21ad2e684b46c6da3fdbca4f6180b6a3fba6b076682d7e6024  data/master/technologies.json
+b6faa4cf339959c0ef64841b7a84bcc4c821112795880c0045ede8e807160f7f  data/product-twins/aqaluxe.json
+f3070ca3a63605f52d95c327abe382ed45db8e0d50ff6afab5f9021b3216062a  data/product-twins/aurora.json
+b59c787b00791c75f2b98b261cbf89e5168f302d80aa5bd09336a7368bdbc039  data/product-twins/glo_face.json
+d31906e57a370533594c18e38be46af216a9af5a6d2b01c1a307765622639ac1  data/product-twins/glo_neck.json
+1684e27d05a4045ba681ff1c89f832403e7fe11a1e7877cfc18ef0800cb48a04  data/product-twins/hydrogen_bottle.json
+94f28f297ae902918cb60c37b1e8120ed4403061ed4c3f0a1ad01946be605408  data/product-twins/innova.json
+40bee361fe378940cf54440891b728af0e894cead950908eabb2a0d76a361edc  data/product-twins/ion_air.json
+9c42505f0381b1c4556ffbe6d41cc25569a3189aca8f1ba0d43c833d2a0ecc99  data/product-twins/novo.json
+59df8a7b2c7d7cd33f0daf2d7080e2c7abf3b538729e9bd89a014a77997b6f29  data/product-twins/paragon.json
+b84c82f0bd2b3cd5af1f2f2e4bfe4613f0d0b3129298048e1f88ddd28bb226ca  data/product-twins/paragon_demi.json
+4af44aace248d79bf787c35ec821ff62cf1ab0c2e1834c9e47cbe5081c7d7ca9  data/product-twins/sko.json
+367a793d04cde49486862ae20b34b5a8b253bf0a3114d7ca31d254cad861ede9  data/product-twins/soleil.json
+137d64e4854e0e63d579e14287d34b9819548a59e6dd9c79968b44a98e82f919  data/product-twins/spa_robe.json
+191127775325f489dc33c4130a0f4b4d19992f1c02ded0fe7f385c6311001dc9  datapackage.json
+b6545df0ab0bb46f94dc7aa4c0a63c12046e31bc53e17a563b8db95108c5e909  manifest.json
+25f5162b275e8cea616868df6e51ef0b91b4f3064e323bc58f06b19bf52a78b9  methodology/README.md
+448f1625972aa8e78eb4a8f26cdd0c179404e32a307af6a8299f619946fe4b14  methodology/data-methodology.md
+e5c62126f2a86cf05e831ab2501730b66825c424c4fea6ecdcf79475405a850f  methodology/scientific-audit.generated.json
+c509c5ed7033f2d561015acfdf4ab269152706db8299b69a6b64255e04374a8e  methodology/scientific-audit.psv
+220dbcdf384c4ee0db1580e1636b5418c53b34528d371d48407187e1bdc6f70e  methodology/scientific-remediation.md
+df23c5d0ce4673f194d01275267f050b0474da69b972727226543b8d1fb7c93f  methodology/scientific-sources.psv
+a049139f4d59c8812629a0bb13f6a93beb91bde13b780083567cb184455ff784  methodology/unresolved-scientific-issues.md
+f763d94afaf07e9f2b5794404f917ed3fa4ffaf4bbb5452040f6c91e251c083f  project_identity.json
+0389edbad42f229693163741052100f44871a345ee20d70d076509061ab3b682  project_metadata.json
+4471f0a494d9b88e93aeb1bd489dcfd6176b68c206031f886e15eea164edc67e  provenance.generated.json
+6b8d3d1b4978584904922e882de26a26bd347dbdd05ab9018ad115fa1272a844  ro-crate-metadata.json
+3eb05594be2a3facfbcb99e391c9363d91ab7e46ed5c7a7d0bfb2763b885b162  schemas/claim.schema.json
+e4749be1e7411bc702b1a730938e73f34223abcec076207645a1ac028e1fd9c0  schemas/content.schema.json
+d76dc4603f9dfe4917fdc53c92e6d09a5d61804a01fdb70f6a4fb2df2ecb1cc9  schemas/product.schema.json
+b093e624957b4fb697cdd694f6a3592949f136185c773899ae8623d18c22fe25  schemas/source.schema.json
+f6638a253cfe4300c4b3dc66b22c6eb32da2533c82df28713c2f9b8753f78b19  schemas/technology.schema.json
+a6f6c4e73bf6801b48bbda285b708cd1f9330ca6fad337b415b62e253535e796  supersession_registry.json

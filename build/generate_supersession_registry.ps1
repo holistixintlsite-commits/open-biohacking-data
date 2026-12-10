@@ -16,6 +16,15 @@ $registry = [ordered]@{
     concept_doi = $metadata.identifiers.concept_doi
     canonical_metadata_source = "project_metadata.json"
 
+    release_candidate = [ordered]@{
+        version = $identity.release.project_version
+        dataset_version = $identity.release.dataset_version
+        doi = $identity.release.release_doi
+        status = $identity.release.release_status
+        predecessor_version = $identity.current_public_release.project_version
+        predecessor_doi = $identity.current_public_release.release_doi
+    }
+
     current_public_release = [ordered]@{
         version = $identity.current_public_release.project_version
         doi = $identity.current_public_release.release_doi
@@ -61,7 +70,7 @@ $json = $registry | ConvertTo-Json -Depth 100
 
 [System.IO.File]::WriteAllText(
     $outputPath,
-    $json + "`n",
+    $json.ReplaceLineEndings("`n") + "`n",
     [System.Text.UTF8Encoding]::new($false)
 )
 

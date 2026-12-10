@@ -4,8 +4,10 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$sourceDir = Join-Path $Root "data\datasets\v1.2"
-$outputDir = Join-Path $Root "data\jsonl\v1.2"
+$metadata = Get-Content (Join-Path $Root "project_metadata.json") -Raw | ConvertFrom-Json -DateKind String
+$version = $metadata.release_candidate.dataset_version
+$sourceDir = Join-Path $Root "data/datasets/v$version"
+$outputDir = Join-Path $Root "data/jsonl/v$version"
 
 New-Item -ItemType Directory -Force -Path $outputDir | Out-Null
 
@@ -16,7 +18,7 @@ $fileCount = 0
 
 foreach ($file in $jsonFiles) {
 
-    $data = Get-Content $file.FullName -Raw | ConvertFrom-Json
+    $data = Get-Content $file.FullName -Raw | ConvertFrom-Json -DateKind String
 
     if ($data -is [System.Array]) {
         $records = @($data)

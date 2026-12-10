@@ -1,0 +1,31 @@
+id|source_type|rights|title|url
+blue|Narrative review|CC-BY-4.0|Blue Light in Dermatology|https://pmc.ncbi.nlm.nih.gov/articles/PMC8307003/
+acne|Systematic review|Rights not established for reuse|Blue-Light Therapy for Acne Vulgaris: A Systematic Review and Meta-Analysis|https://pubmed.ncbi.nlm.nih.gov/31712293/
+aad|Clinical guideline|Rights not established for reuse|Guidelines of care for the management of acne vulgaris|https://pubmed.ncbi.nlm.nih.gov/38300170/
+optical|Exposure guideline|Publisher material, citation only|ICNIRP Guidelines on Limits of Exposure to Incoherent Visible and Infrared Radiation|https://www.icnirp.org/cms/upload/publications/ICNIRPbroadband.pdf
+cie|Scientific position statement|Publisher material, citation only|CIE Position Statement on the Blue Light Hazard|https://files.cie.co.at/Pubs/PS/CIE%20Position%20Statement%20on%20Blue%20Light%20Hazard%20%28April%202019%29.pdf
+sleep|Controlled crossover study|Rights not established for reuse|Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness|https://pubmed.ncbi.nlm.nih.gov/25535358/
+k093963|Device-specific FDA record|Government record includes third-party submission materials, citation only|FDA 510(k) K093963: Quasar Blue Light Therapy System|https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K093963
+clearance|Regulatory guidance|US federal agency material, citation only|FDA Premarket Notification 510(k)|https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k
+ftc|Regulatory guidance|US federal agency material, citation only|FTC Health Products Compliance Guidance|https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance
+hreview|Systematic review|CC-BY-4.0|Hydrogen Water: Extra Healthy or a Hoax? A Systematic Review|https://pmc.ncbi.nlm.nih.gov/articles/PMC10816294/
+si|Metrology reference|US federal agency material, citation only|NIST Guide to the SI, Chapter 7: Rules and Style Conventions for Expressing Values of Quantities|https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values
+orp|Model analysis and narrative review|CC-BY-4.0|ORP should not be used to estimate or compare concentrations of aqueous H2: An in silico analysis and narrative synopsis|https://doi.org/10.3389/frfst.2022.1007001
+hbottle|Laboratory study|CC-BY-NC-SA-4.0|Electrolytic hydrogen-generating bottle supplies drinking water with free/combined chlorine and ozone repressed within safety standard under hydrogen-rich conditions|https://pmc.ncbi.nlm.nih.gov/articles/PMC8130662/
+henry|Thermochemical reference|NIST database, citation only|NIST Chemistry WebBook: Hydrogen, Henry's Law data|https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=10
+ir|Radiation protection reference|Publisher material, citation only|ICNIRP Infrared Warming Cabins|https://www.icnirp.org/en/applications/infrared-warming-cabins/infrared-warming-cabins.html
+irrev|Systematic review|CC-BY-4.0|Clinical Effects of Regular Dry Sauna Bathing: A Systematic Review|https://pmc.ncbi.nlm.nih.gov/articles/PMC5941775/
+heat|Public-health guidance|US federal agency material, citation only|CDC/NIOSH Heat-related Illnesses|https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+pbm|Reporting methods article|Rights not established for reuse|Parameter Reproducibility in Photobiomodulation|https://pmc.ncbi.nlm.nih.gov/articles/PMC4799704/
+ions|Public-health technical reference|US federal agency material, citation only|EPA: What are ionizers and other ozone generating air cleaners?|https://www.epa.gov/indoor-air-quality-iaq/what-are-ionizers-and-other-ozone-generating-air-cleaners
+ozone|Public-health guidance|US federal agency material, citation only|EPA: Ozone Generators that are Sold as Air Cleaners|https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cleaners
+carb|Regulatory registry|State agency material, citation only|List of CARB-Certified Air Cleaning Devices|https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices
+nrc|Radiation protection reference|US federal agency material with credited third-party material, citation only|NRC: Negative Ion Products Containing Radioactive Material|https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/negative-ion-products-containing-radioactive-material
+mood|Review and meta-analysis|CC-BY-2.0|Air ions and mood outcomes: a review and meta-analysis|https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/
+emc|Regulatory guidance|US federal agency material, citation only|FDA: Electromagnetic Compatibility (EMC) of Medical Devices|https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electromagnetic-compatibility-emc-medical-devices
+physio|Model-specific manufacturer labeling|Manufacturer material, citation only|Orthofix PhysioStim Instruction Manual, Prescription Information|https://orthofix.com/wp-content/uploads/2023/07/PS-2303-AW-20123489-PhysioStim-Manual-CE-Update-Rev-AJ-v4-CLEAN.pdf#page=4
+pemf|Narrative review|Rights not established for reuse|The Use of Pulsed Electromagnetic Field to Modulate Inflammation and Improve Tissue Regeneration: A Review|https://doi.org/10.1089/bioe.2019.0026
+hz|Metrology reference|US federal agency material, citation only|NIST SI Units: Time|https://www.nist.gov/pml/owm/si-units-time
+schumann|Scientific explanatory resource|US federal agency material with credited source material, citation only|NASA Scientific Visualization Studio: Lightning Reverb|https://science.nasa.gov/svs/lightning-reverb/
+schumann_measure|Primary measurement study|Rights not established for reuse|Study of the variations in the Schumann resonances parameters measured in a southern Mediterranean environment|https://pubmed.ncbi.nlm.nih.gov/32041049/
+thz|Narrative review|Rights not established for reuse|A Review of Feasible Applications of THz Waves in Medical Diagnostics and Treatments|https://pmc.ncbi.nlm.nih.gov/articles/PMC8837828/

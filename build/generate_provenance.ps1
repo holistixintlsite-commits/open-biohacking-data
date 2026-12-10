@@ -5,6 +5,10 @@ param(
 $ErrorActionPreference = "Stop"
 
 $outputPath = Join-Path $Root "provenance.generated.json"
+$metadata = Get-Content (Join-Path $Root "project_metadata.json") -Raw | ConvertFrom-Json
+$candidate = $metadata.release_candidate
+$datasetVersion = $candidate.dataset_version
+$archivedDatasetVersion = $metadata.project.dataset_version
 
 $inputs = @(
     "project_metadata.json",
@@ -14,16 +18,30 @@ $inputs = @(
     "catalog.jsonld",
     "ro-crate-metadata.json",
     "DATA_DICTIONARY.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "manifest.json",
+    "data/master/dataset_manifest.json",
+    "methodology/scientific-audit.psv",
+    "methodology/scientific-sources.psv",
+    "methodology/scientific-audit.generated.json",
+    "methodology/unresolved-scientific-issues.md",
+    "corpus/v$datasetVersion/manifest.json"
 )
+$baselineDirectory = "data/datasets/v$archivedDatasetVersion"
+$inputs += Get-ChildItem (Join-Path $Root $baselineDirectory) -File | Sort-Object Name |
+    ForEach-Object { "$baselineDirectory/$($_.Name)" }
 
 $generators = @(
+    "build/generate_scientific_release.py",
+    "build/generate_checksums.py",
     "build/generate_interoperability.ps1",
     "build/generate_catalog_jsonld.ps1",
     "build/generate_ro_crate.ps1",
     "build/generate_jsonl.ps1",
     "build/generate_project_identity.ps1",
-    "build/generate_supersession_registry.ps1"
+    "build/generate_supersession_registry.ps1",
+    "build/generate_provenance.ps1",
+    "build/build_release.ps1"
 )
 
 function Get-NormalizedTextBytes {
@@ -88,30 +106,33 @@ $generatorRecords = @(
     }
 )
 
-$jsonlFiles = Get-ChildItem (Join-Path $Root "data\jsonl\v1.2") -Filter "*.jsonl" -File |
+$jsonlDirectory = "data/jsonl/v$datasetVersion"
+$jsonlFiles = Get-ChildItem (Join-Path $Root $jsonlDirectory) -Filter "*.jsonl" -File |
     Sort-Object Name
 
 $jsonlRecords = @(
     foreach ($file in $jsonlFiles) {
-        $relative = "data/jsonl/v1.2/$($file.Name)"
+        $relative = "$jsonlDirectory/$($file.Name)"
         Get-RelativeSha256Record -RelativePath $relative
     }
+    Get-RelativeSha256Record -RelativePath "corpus/v$datasetVersion/documents.jsonl"
 )
 
 $provenance = [ordered]@{
     project = "Holistix Open Biohacking Data Project"
 
     release = [ordered]@{
-        project_version = "1.5.0"
-        dataset_version = "1.2"
-        status = "published"
-        release_doi = "10.5281/zenodo.21862535"
-        concept_doi = "10.5281/zenodo.20978709"
+        project_version = $candidate.project_version
+        dataset_version = $datasetVersion
+        status = $candidate.release_status
+        release_doi = $candidate.release_doi
+        concept_doi = $metadata.identifiers.concept_doi
+        archived_release_doi = $metadata.identifiers.current_release_doi
     }
 
     generation = [ordered]@{
         deterministic = $true
-        generated_by = "PowerShell build pipeline"
+        generated_by = "Python and PowerShell release pipeline"
         generated_artifact = "provenance.generated.json"
         self_hash_excluded = $true
         source_revision_embedded = $false
@@ -129,7 +150,7 @@ $provenance = [ordered]@{
         hashes_normalized_text_content = $true
         avoids_self_referential_hashing = $true
         avoids_unreleased_git_commit_binding = $true
-        release_doi_matches_published_release = $true
+        unreleased_candidate_has_no_version_doi = $true
     }
 }
 
@@ -137,7 +158,7 @@ $json = $provenance | ConvertTo-Json -Depth 100
 
 [System.IO.File]::WriteAllText(
     $outputPath,
-    $json + "`n",
+    $json.ReplaceLineEndings("`n") + "`n",
     [System.Text.UTF8Encoding]::new($false)
 )
 

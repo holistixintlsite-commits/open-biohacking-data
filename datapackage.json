@@ -4,9 +4,9 @@
   "name": "holistix-open-biohacking-data",
   "title": "Holistix Open Biohacking Data Project",
   "description": "Open structured reference data for wellness technologies, product specifications, safety information, evidence metadata, claim boundaries, provenance, and machine-readable product intelligence.",
-  "version": "1.5.0",
-  "dataset_version": "1.2",
-  "release_status": "published",
+  "version": "1.6.0-rc.1",
+  "dataset_version": "1.3",
+  "release_status": "release_candidate",
   "id": "https://doi.org/10.5281/zenodo.20978709",
   "homepage": "https://www.holistixintl.com/pages/open-biohacking-data-index",
   "repository": "https://github.com/holistixintlsite-commits/open-biohacking-data",
@@ -19,14 +19,14 @@
   ],
   "identifiers": {
     "concept_doi": "10.5281/zenodo.20978709",
-    "release_doi": "10.5281/zenodo.21862535",
-    "previous_release_doi": "10.5281/zenodo.21574706"
+    "release_doi": null,
+    "previous_release_doi": "10.5281/zenodo.21862535"
   },
   "versioning": {
-    "project_release": "1.5.0",
-    "canonical_subject_dataset_release": "1.2",
-    "previous_project_release": "1.4",
-    "previous_project_release_doi": "10.5281/zenodo.21574706",
+    "project_release": "1.6.0-rc.1",
+    "canonical_subject_dataset_release": "1.3",
+    "previous_project_release": "1.5.0",
+    "previous_project_release_doi": "10.5281/zenodo.21862535",
     "versioning_rule": "Project release versions and subject dataset versions are independently managed. A project release does not automatically increment unchanged subject datasets."
   },
   "provenance": {
@@ -37,19 +37,19 @@
     "version_history": "VERSION_HISTORY.md",
     "known_limitations": "KNOWN_LIMITATIONS.md"
   },
-  "resource_count": 59,
+  "resource_count": 74,
   "resources": [
     {
-      "name": "blue-light-therapy-reference-index-v1.2-csv",
+      "name": "blue-light-therapy-reference-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.csv",
+      "path": "data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 14913,
-      "hash": "sha256:e091fb437544254d49f65a383e6c1737417748dbac95ba6bfc3a5e286447436f",
+      "bytes": 11630,
+      "hash": "sha256:19eceaaed6c1496d5f0b7c924c57d31e9f5d78be6df641a752e28676df740d84",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -121,33 +121,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "blue-light-therapy-reference-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/blue-light-therapy-reference-index-v1.2.json",
+      "name": "blue-light-therapy-reference-index-v1.3-json",
+      "path": "data/datasets/v1.3/blue-light-therapy-reference-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 23798,
-      "hash": "sha256:f573b829946016e3361238c5e1908da3b0b870b8b87ea9529cf1c6dc5eb5a0e2",
+      "bytes": 20554,
+      "hash": "sha256:beb7205feed2e705b8b755c00a03194b4d11ee06d7ad59cd09ce869a767ba661",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "hydrogen-water-reference-index-v1.2-csv",
+      "name": "hydrogen-water-reference-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/hydrogen-water-reference-index-v1.2.csv",
+      "path": "data/datasets/v1.3/hydrogen-water-reference-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 9694,
-      "hash": "sha256:08148580b549d0b7dc2239c7bec7f8d7400b8a7e7ecb887ee273765a4ee3a922",
+      "bytes": 7489,
+      "hash": "sha256:0274a6a4d5e639fc979b3e3ea5d399fad79d37aaf23dd3266794ddac47aab283",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -219,33 +221,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "hydrogen-water-reference-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/hydrogen-water-reference-index-v1.2.json",
+      "name": "hydrogen-water-reference-index-v1.3-json",
+      "path": "data/datasets/v1.3/hydrogen-water-reference-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 15280,
-      "hash": "sha256:c761bc8e6b515923cb7ab5501b75b9496196b4c70b53fccf597e0dcec19ef4f1",
+      "bytes": 13106,
+      "hash": "sha256:b87b1c27eb6c1102edaaef35021db491fc7d2523958221a4624c1ed9d4926fea",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "infrared-therapy-reference-index-v1.2-csv",
+      "name": "infrared-therapy-reference-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/infrared-therapy-reference-index-v1.2.csv",
+      "path": "data/datasets/v1.3/infrared-therapy-reference-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 9922,
-      "hash": "sha256:247dc7cd4e3bd2c150ee0a978dd426425215ea237eff0029bc37e27dfaa9a9c8",
+      "bytes": 7525,
+      "hash": "sha256:6a25668f0068d20746e0ddc5bc8ff447a5dc78d31f5cb8d003e5b559a28a6e8c",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -317,33 +321,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "infrared-therapy-reference-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/infrared-therapy-reference-index-v1.2.json",
+      "name": "infrared-therapy-reference-index-v1.3-json",
+      "path": "data/datasets/v1.3/infrared-therapy-reference-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 15522,
-      "hash": "sha256:e7948e12bc5e94a1c32654cd7db02abc9cba2303c954e9ada13c169b221ccd58",
+      "bytes": 13152,
+      "hash": "sha256:bae8f8072f8227976f0c3690edfac1feb46766fee40b7c149db5f202510f4586",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "negative-ion-safety-index-v1.2-csv",
+      "name": "negative-ion-safety-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/negative-ion-safety-index-v1.2.csv",
+      "path": "data/datasets/v1.3/negative-ion-safety-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 16774,
-      "hash": "sha256:67de4ff323f30c3223e30d460312c1f3b7b7a0b6d7aca78c1750bab4486f70a7",
+      "bytes": 12859,
+      "hash": "sha256:478812c5cad4766c82cbb0a592bbafa339be4a643329e76f8f91fbc5bc13fb4f",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -415,33 +421,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "negative-ion-safety-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/negative-ion-safety-index-v1.2.json",
+      "name": "negative-ion-safety-index-v1.3-json",
+      "path": "data/datasets/v1.3/negative-ion-safety-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 26096,
-      "hash": "sha256:cde415a408503d44e404f21eab765b62962f5a4f2894fa1c125e639836a7684c",
+      "bytes": 22246,
+      "hash": "sha256:2c59a8027904fa87bb345c39e2c209793eee3969b79b4c3d85968f8321dcbb2b",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "pemf-contraindications-database-v1.2-csv",
+      "name": "pemf-contraindications-database-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/pemf-contraindications-database-v1.2.csv",
+      "path": "data/datasets/v1.3/pemf-contraindications-database-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 10516,
-      "hash": "sha256:ee30f7362bad537c840de5f22d814ec1494af81f7e24829ce830ab60fdd28952",
+      "bytes": 9084,
+      "hash": "sha256:16a9422d8acd83928963077e06b1aec2692acb18e866dceb0a87cccc654d7a89",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -509,33 +517,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "pemf-contraindications-database-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/pemf-contraindications-database-v1.2.json",
+      "name": "pemf-contraindications-database-v1.3-json",
+      "path": "data/datasets/v1.3/pemf-contraindications-database-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 16783,
-      "hash": "sha256:9acc39c4fa1e4f78902df816275eef0a41fe8757ffae9cb03d2e183bbd443ffc",
+      "bytes": 15362,
+      "hash": "sha256:7638ed4b8fbd9cdf3d9cdd9d215d93a20fa8b68132b8e9b619ec57654ba7933c",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "pemf-frequency-index-v1.2-csv",
+      "name": "pemf-frequency-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/pemf-frequency-index-v1.2.csv",
+      "path": "data/datasets/v1.3/pemf-frequency-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 17431,
-      "hash": "sha256:bfe48bb2b08ad706d5bf698ed786a1f12f0586359c9cdefe1dc33a9ee3abb066",
+      "bytes": 13273,
+      "hash": "sha256:e25fa121d5b355343d37c3915c5491ffed4dcd729c66383af36e3ec12e3947c2",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -607,33 +617,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "pemf-frequency-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/pemf-frequency-index-v1.2.json",
+      "name": "pemf-frequency-index-v1.3-json",
+      "path": "data/datasets/v1.3/pemf-frequency-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 26245,
-      "hash": "sha256:4ec30a99588bd73de364801fc32c739989b2a00ecc6d33d1b1cc94fc33766a3e",
+      "bytes": 22140,
+      "hash": "sha256:5cb05fe7f0e076fbb04ea9746ff3728331af27876462305272d6ad4af1bfe99d",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "red-light-dose-index-v1.2-csv",
+      "name": "red-light-dose-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/red-light-dose-index-v1.2.csv",
+      "path": "data/datasets/v1.3/red-light-dose-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 8338,
-      "hash": "sha256:717b61f6e2e425b773167d66c39dd38fdba40fa826f531a849397d2ec9423b4a",
+      "bytes": 5771,
+      "hash": "sha256:5392845fe6d14cb9dd2d36c4d8f90a5a6d71af9beb6eceda1d3c52fefb33276e",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -705,33 +717,35 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "red-light-dose-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/red-light-dose-index-v1.2.json",
+      "name": "red-light-dose-index-v1.3-json",
+      "path": "data/datasets/v1.3/red-light-dose-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 11529,
-      "hash": "sha256:8fde7d8481dc188025eb8238cb6046ee1f1eff7382165511e281cdd5e73c25de",
+      "bytes": 8983,
+      "hash": "sha256:12d305db60b522a9acf6fb532ef7b54cab7fa901258272ef9407fd8d3766c1c9",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
-      "name": "terahertz-device-reference-index-v1.2-csv",
+      "name": "terahertz-device-reference-index-v1.3-csv",
       "type": "table",
-      "path": "data/datasets/v1.2/terahertz-device-reference-index-v1.2.csv",
+      "path": "data/datasets/v1.3/terahertz-device-reference-index-v1.3.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 13092,
-      "hash": "sha256:0daeb5621d23022e6f247b4acea16b7d2cb271578a32261304b883478db11932",
+      "bytes": 10469,
+      "hash": "sha256:6d85a4af85529238bc1f9e694ab240ae77fbebb141bb9f330195147868f199cd",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true,
       "schema": {
         "fields": [
@@ -803,37 +817,37 @@
             "name": "citation_note",
             "type": "string"
           }
+        ],
+        "primaryKey": [
+          "record_id"
         ]
       }
     },
     {
-      "name": "terahertz-device-reference-index-v1.2-json",
-      "type": "file",
-      "path": "data/datasets/v1.2/terahertz-device-reference-index-v1.2.json",
+      "name": "terahertz-device-reference-index-v1.3-json",
+      "path": "data/datasets/v1.3/terahertz-device-reference-index-v1.3.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 21053,
-      "hash": "sha256:a953c08187a6bbca9d9c86ee9698f242813ed353410108f936ee9ddd455c3ca0",
+      "bytes": 18451,
+      "hash": "sha256:f0ce35e14713050352e947c4957c945ed1e431f3a7b56571cd59ae424e8db911",
       "role": "canonical-subject-dataset",
-      "dataset_version": "1.2",
+      "dataset_version": "1.3",
       "canonical": true
     },
     {
       "name": "all_dataset_records-json",
-      "type": "file",
       "path": "data/master/all_dataset_records.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 165023,
-      "hash": "sha256:0e58921dc82fa89713f02d792bc50e6d4d5a2511400803583d1ee887d9817e88",
+      "bytes": 142704,
+      "hash": "sha256:2b3891d3dd5071a5b33970e6a83a21929a24b13d6fc71c737bb414b9fdf52751",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "answer-fuel-hydrogen-water-ppb-v1-json",
-      "type": "file",
       "path": "data/master/answer-fuel-hydrogen-water-ppb-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -845,7 +859,6 @@
     },
     {
       "name": "answer-fuel-near-infrared-v1-json",
-      "type": "file",
       "path": "data/master/answer-fuel-near-infrared-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -857,7 +870,6 @@
     },
     {
       "name": "answer-fuel-pemf-frequency-v1-json",
-      "type": "file",
       "path": "data/master/answer-fuel-pemf-frequency-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -869,7 +881,6 @@
     },
     {
       "name": "answer-fuel-red-light-dose-v1-json",
-      "type": "file",
       "path": "data/master/answer-fuel-red-light-dose-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -881,7 +892,6 @@
     },
     {
       "name": "answer-fuel-terahertz-safety-v1-json",
-      "type": "file",
       "path": "data/master/answer-fuel-terahertz-safety-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -893,7 +903,6 @@
     },
     {
       "name": "canonical_urls-json",
-      "type": "file",
       "path": "data/master/canonical_urls.json",
       "format": "json",
       "mediatype": "application/json",
@@ -905,7 +914,6 @@
     },
     {
       "name": "claim-boundary-registry-v1-json",
-      "type": "file",
       "path": "data/master/claim-boundary-registry-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -917,19 +925,17 @@
     },
     {
       "name": "claims_registry-json",
-      "type": "file",
       "path": "data/master/claims_registry.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 60933,
-      "hash": "sha256:6b89dbe3b083dfdeefb6ca13e85a9ea5194a2a7605fd0bfa22a683543ac5e880",
+      "bytes": 101573,
+      "hash": "sha256:34be671276fcdf0d19c7058925f0c70a09bc35fb71b7fa68cb7c92ab5651b45d",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "commercial_policies-json",
-      "type": "file",
       "path": "data/master/commercial_policies.json",
       "format": "json",
       "mediatype": "application/json",
@@ -941,7 +947,6 @@
     },
     {
       "name": "content_registry-json",
-      "type": "file",
       "path": "data/master/content_registry.json",
       "format": "json",
       "mediatype": "application/json",
@@ -953,7 +958,6 @@
     },
     {
       "name": "contradiction-map-pemf-frequency-v1-json",
-      "type": "file",
       "path": "data/master/contradiction-map-pemf-frequency-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -965,7 +969,6 @@
     },
     {
       "name": "contradiction-map-red-light-dose-v1-json",
-      "type": "file",
       "path": "data/master/contradiction-map-red-light-dose-v1.json",
       "format": "json",
       "mediatype": "application/json",
@@ -977,31 +980,28 @@
     },
     {
       "name": "dataset_manifest-json",
-      "type": "file",
       "path": "data/master/dataset_manifest.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 2162,
-      "hash": "sha256:e541e5f082bacde0d807fc8a7bd4acfa4d3573cef7c8a34e68b046cd707eebbb",
+      "bytes": 2426,
+      "hash": "sha256:206bd1e88fcefc5069a750e1718ed5067b6111673bd70413e8f755fd5d38c292",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "evidence_registry-json",
-      "type": "file",
       "path": "data/master/evidence_registry.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 53150,
-      "hash": "sha256:b52d7b7ed4e4dd2ed0de01b760958898f7ec18bf212138ee757a8eea46b7ce1c",
+      "bytes": 48824,
+      "hash": "sha256:3f8cef76db51bfb2e58c84811a27019fc007ba6d5c52c7aba9050b9999adeb7b",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "holistix-ai-answer-manifest-v1.4-json",
-      "type": "file",
       "path": "data/master/holistix-ai-answer-manifest-v1.4.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1013,7 +1013,6 @@
     },
     {
       "name": "product_specifications-json",
-      "type": "file",
       "path": "data/master/product_specifications.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1025,7 +1024,6 @@
     },
     {
       "name": "product_technology_relationships-json",
-      "type": "file",
       "path": "data/master/product_technology_relationships.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1037,7 +1035,6 @@
     },
     {
       "name": "products-json",
-      "type": "file",
       "path": "data/master/products.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1049,43 +1046,39 @@
     },
     {
       "name": "project-json",
-      "type": "file",
       "path": "data/master/project.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 740,
-      "hash": "sha256:20b458175e24c65d3981b3c0dda3cb76edd2196c5a96658e2d9d3690e79214fa",
+      "bytes": 742,
+      "hash": "sha256:ddfcbc9dccec86947292408f66238cd412bcc33ac18d5edc16a9b54eaab7d2c8",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "safety_registry-json",
-      "type": "file",
       "path": "data/master/safety_registry.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 47457,
-      "hash": "sha256:e91cea7c2e4800520d380899e68271f920dd7ea289a2fc8b8f7b0a6dc5a0c2e9",
+      "bytes": 35450,
+      "hash": "sha256:50f4ca8ac967d5606018e895740321d269948154cea0e9828b31c42a7d127a23",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "sources_registry-json",
-      "type": "file",
       "path": "data/master/sources_registry.json",
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 8734,
-      "hash": "sha256:cb5dc56c74c6c37580191e6809e9c31b580131952ab8e2c7fef8030401d08f89",
+      "bytes": 14311,
+      "hash": "sha256:c9fae381ecf75c6ca90fc93f3eecef9655381fbf231f900798b74627470f2b96",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
     {
       "name": "technologies-json",
-      "type": "file",
       "path": "data/master/technologies.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1097,7 +1090,6 @@
     },
     {
       "name": "product-twin-aqaluxe-json",
-      "type": "file",
       "path": "data/product-twins/aqaluxe.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1109,7 +1101,6 @@
     },
     {
       "name": "product-twin-aurora-json",
-      "type": "file",
       "path": "data/product-twins/aurora.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1121,7 +1112,6 @@
     },
     {
       "name": "product-twin-glo_face-json",
-      "type": "file",
       "path": "data/product-twins/glo_face.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1133,7 +1123,6 @@
     },
     {
       "name": "product-twin-glo_neck-json",
-      "type": "file",
       "path": "data/product-twins/glo_neck.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1145,7 +1134,6 @@
     },
     {
       "name": "product-twin-hydrogen_bottle-json",
-      "type": "file",
       "path": "data/product-twins/hydrogen_bottle.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1157,7 +1145,6 @@
     },
     {
       "name": "product-twin-innova-json",
-      "type": "file",
       "path": "data/product-twins/innova.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1169,7 +1156,6 @@
     },
     {
       "name": "product-twin-ion_air-json",
-      "type": "file",
       "path": "data/product-twins/ion_air.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1181,7 +1167,6 @@
     },
     {
       "name": "product-twin-novo-json",
-      "type": "file",
       "path": "data/product-twins/novo.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1193,7 +1178,6 @@
     },
     {
       "name": "product-twin-paragon_demi-json",
-      "type": "file",
       "path": "data/product-twins/paragon_demi.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1205,7 +1189,6 @@
     },
     {
       "name": "product-twin-paragon-json",
-      "type": "file",
       "path": "data/product-twins/paragon.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1217,7 +1200,6 @@
     },
     {
       "name": "product-twin-sko-json",
-      "type": "file",
       "path": "data/product-twins/sko.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1229,7 +1211,6 @@
     },
     {
       "name": "product-twin-soleil-json",
-      "type": "file",
       "path": "data/product-twins/soleil.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1241,7 +1222,6 @@
     },
     {
       "name": "product-twin-spa_robe-json",
-      "type": "file",
       "path": "data/product-twins/spa_robe.json",
       "format": "json",
       "mediatype": "application/json",
@@ -1253,7 +1233,6 @@
     },
     {
       "name": "schema-claim.schema-json",
-      "type": "file",
       "path": "schemas/claim.schema.json",
       "format": "json",
       "mediatype": "application/schema+json",
@@ -1265,7 +1244,6 @@
     },
     {
       "name": "schema-content.schema-json",
-      "type": "file",
       "path": "schemas/content.schema.json",
       "format": "json",
       "mediatype": "application/schema+json",
@@ -1277,7 +1255,6 @@
     },
     {
       "name": "schema-product.schema-json",
-      "type": "file",
       "path": "schemas/product.schema.json",
       "format": "json",
       "mediatype": "application/schema+json",
@@ -1289,7 +1266,6 @@
     },
     {
       "name": "schema-source.schema-json",
-      "type": "file",
       "path": "schemas/source.schema.json",
       "format": "json",
       "mediatype": "application/schema+json",
@@ -1301,7 +1277,6 @@
     },
     {
       "name": "schema-technology.schema-json",
-      "type": "file",
       "path": "schemas/technology.schema.json",
       "format": "json",
       "mediatype": "application/schema+json",
@@ -1312,8 +1287,117 @@
       "canonical": true
     },
     {
-      "name": "methodology-data-methodology-md",
-      "type": "file",
+      "name": "educational-corpus-documents-jsonl",
+      "path": "corpus/v1.3/documents.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 76216,
+      "hash": "sha256:8c98cca6519684e2fe4f762895f206f07ffc5b68e1202ac9c6e34a2c8557806d",
+      "role": "educational-corpus",
+      "canonical": false
+    },
+    {
+      "name": "educational-corpus-manifest-json",
+      "path": "corpus/v1.3/manifest.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 838,
+      "hash": "sha256:27112c4eb8de87a5a7f3fa55cc5064df1c7181d1d8ee0862bd820d7713beee27",
+      "role": "educational-corpus",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-blue-light-therapy-reference-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/blue-light-therapy-reference-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 16906,
+      "hash": "sha256:b87a8fb2d5aaebe844474e4807ecd0f1a6cacd1ad45fdacd63f73d80a91a0e40",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-hydrogen-water-reference-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/hydrogen-water-reference-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 10488,
+      "hash": "sha256:2d0934cde184ca6ea21cbaec7e32e04025f106adb2c5f5c71c9f325ed08a36d2",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-infrared-therapy-reference-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/infrared-therapy-reference-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 10530,
+      "hash": "sha256:0593594568cdb73faa7c57996b9a4fc4ab31dbfb722412170f29686e2d6fcd8c",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-negative-ion-safety-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/negative-ion-safety-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 18470,
+      "hash": "sha256:d453e22b85a0a5feeaed6b34c2fd0a0797c7080f53af83fdf6029c34a7d497c0",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-pemf-contraindications-database-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/pemf-contraindications-database-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 12606,
+      "hash": "sha256:405c51db492453885c33bf48a665151fff4c966263465e34421e9a0463d26f00",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-pemf-frequency-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/pemf-frequency-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 19869,
+      "hash": "sha256:a96c27654162a7a0511d4c2ac91e77dc8e79ccf7bd58ef660a6ee8ca52a15471",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-red-light-dose-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/red-light-dose-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 8116,
+      "hash": "sha256:2108c928bb326adade7e3faa60f8040f89caf4d238d989e0fe9da34870e43370",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "subject-dataset-export-terahertz-device-reference-index-v1.3-jsonl",
+      "path": "data/jsonl/v1.3/terahertz-device-reference-index-v1.3.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 15099,
+      "hash": "sha256:44f9e23616fc9017659783d5bddcaeb52300f59536b6d037b6116631a1356020",
+      "role": "subject-dataset-export",
+      "canonical": false
+    },
+    {
+      "name": "methodology-documentation-data-methodology-md",
       "path": "methodology/data-methodology.md",
       "format": "md",
       "mediatype": "text/markdown",
@@ -1324,14 +1408,68 @@
       "canonical": true
     },
     {
-      "name": "methodology-readme-md",
-      "type": "file",
+      "name": "methodology-documentation-readme-md",
       "path": "methodology/README.md",
       "format": "md",
       "mediatype": "text/markdown",
       "encoding": "utf-8",
       "bytes": 1304,
       "hash": "sha256:25f5162b275e8cea616868df6e51ef0b91b4f3064e323bc58f06b19bf52a78b9",
+      "role": "methodology-documentation",
+      "canonical": true
+    },
+    {
+      "name": "methodology-documentation-scientific-audit.generated-json",
+      "path": "methodology/scientific-audit.generated.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 85115,
+      "hash": "sha256:e5c62126f2a86cf05e831ab2501730b66825c424c4fea6ecdcf79475405a850f",
+      "role": "methodology-documentation",
+      "canonical": true
+    },
+    {
+      "name": "methodology-documentation-scientific-audit-psv",
+      "path": "methodology/scientific-audit.psv",
+      "format": "psv",
+      "mediatype": "text/plain",
+      "encoding": "utf-8",
+      "bytes": 23919,
+      "hash": "sha256:c509c5ed7033f2d561015acfdf4ab269152706db8299b69a6b64255e04374a8e",
+      "role": "methodology-documentation",
+      "canonical": true
+    },
+    {
+      "name": "methodology-documentation-scientific-remediation-md",
+      "path": "methodology/scientific-remediation.md",
+      "format": "md",
+      "mediatype": "text/markdown",
+      "encoding": "utf-8",
+      "bytes": 2987,
+      "hash": "sha256:220dbcdf384c4ee0db1580e1636b5418c53b34528d371d48407187e1bdc6f70e",
+      "role": "methodology-documentation",
+      "canonical": true
+    },
+    {
+      "name": "methodology-documentation-scientific-sources-psv",
+      "path": "methodology/scientific-sources.psv",
+      "format": "psv",
+      "mediatype": "text/plain",
+      "encoding": "utf-8",
+      "bytes": 6063,
+      "hash": "sha256:df23c5d0ce4673f194d01275267f050b0474da69b972727226543b8d1fb7c93f",
+      "role": "methodology-documentation",
+      "canonical": true
+    },
+    {
+      "name": "methodology-documentation-unresolved-scientific-issues-md",
+      "path": "methodology/unresolved-scientific-issues.md",
+      "format": "md",
+      "mediatype": "text/markdown",
+      "encoding": "utf-8",
+      "bytes": 3029,
+      "hash": "sha256:a049139f4d59c8812629a0bb13f6a93beb91bde13b780083567cb184455ff784",
       "role": "methodology-documentation",
       "canonical": true
     }

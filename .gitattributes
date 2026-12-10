@@ -5,4 +5,8 @@
 *.yml text eol=lf
 *.yaml text eol=lf
 *.cff text eol=lf
-*.txt text eol=lf*.jsonl text eol=lf
+*.txt text eol=lf
+*.jsonl text eol=lf
+*.jsonld text eol=lf
+*.psv text eol=lf
+*.py text eol=lf

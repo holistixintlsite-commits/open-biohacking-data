@@ -2,6 +2,10 @@
 
 This changelog records material project-level changes. Canonical subject datasets are versioned independently from project infrastructure.
 
+## [1.6.0-rc.1] - 2026-12-10
+
+Scientific remediation candidate with eight v1.3 subject datasets, 111 stable IDs, a source and rights audit, and an offline-built 92-document educational corpus. The candidate has no version DOI.
+
 ## [1.5.0] - 2026-08-09
 
 Status: Published

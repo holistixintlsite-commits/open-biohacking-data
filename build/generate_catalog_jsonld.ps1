@@ -12,6 +12,8 @@ if (-not (Test-Path $datapackagePath)) {
 }
 
 $package = Get-Content $datapackagePath -Raw | ConvertFrom-Json
+$versionSuffix = "-v$([regex]::Escape($package.dataset_version))$"
+$manifest = Get-Content (Join-Path $Root "manifest.json") -Raw | ConvertFrom-Json
 
 $canonicalResources = @(
     $package.resources |
@@ -31,14 +33,11 @@ $datasets = foreach ($group in $groups) {
 
     $first = $group.Group | Select-Object -First 1
 
-    $datasetName = $group.Name `
-        -replace '-v1\.2$','' `
-        -replace '-',' '
-
-    $datasetTitle = [System.Globalization.CultureInfo]::InvariantCulture.TextInfo.ToTitleCase($datasetName)
-
-$datasetSlug = $group.Name -replace '-v1\.2$',''
-$datasetUrl = "https://www.holistixintl.com/pages/$datasetSlug"
+    $datasetSlug = $group.Name -replace $versionSuffix,''
+    $entry = $manifest.datasets | Where-Object slug -CEQ $datasetSlug
+    if (!$entry) { throw "No dataset manifest entry for $datasetSlug" }
+    $datasetTitle = $entry.name
+    $datasetUrl = $entry.page
 
     $distributions = foreach ($resource in ($group.Group | Sort-Object name)) {
 
@@ -54,34 +53,21 @@ $datasetUrl = "https://www.holistixintl.com/pages/$datasetSlug"
         }
     }
 
-    $jsonlPath = "data/jsonl/v1.2/$($group.Name).jsonl"
-    $jsonlFullPath = Join-Path $Root ($jsonlPath -replace '/','\')
-
-    if (-not (Test-Path $jsonlFullPath)) {
+    $jsonlPath = "data/jsonl/v$($package.dataset_version)/$($group.Name).jsonl"
+    $jsonl = $package.resources | Where-Object path -CEQ $jsonlPath
+    if (!$jsonl) {
         throw "Missing JSONL distribution: $jsonlPath"
     }
 
     $jsonlRawUrl = "https://raw.githubusercontent.com/holistixintlsite-commits/open-biohacking-data/main/$jsonlPath"
 
-    $jsonlText = Get-Content $jsonlFullPath -Raw
-    $jsonlNormalized = $jsonlText -replace "`r`n", "`n" -replace "`r", "`n"
-    $jsonlBytes = [System.Text.UTF8Encoding]::new($false).GetBytes($jsonlNormalized)
-
-    $sha = [System.Security.Cryptography.SHA256]::Create()
-    try {
-        $jsonlHash = ([System.BitConverter]::ToString($sha.ComputeHash($jsonlBytes))).Replace("-","").ToLowerInvariant()
-    }
-    finally {
-        $sha.Dispose()
-    }
-
     $distributions += [ordered]@{
         "@type" = "DataDownload"
         name = "$($group.Name)-jsonl"
-        encodingFormat = "application/jsonl"
+        encodingFormat = $jsonl.mediatype
         contentUrl = $jsonlRawUrl
-        contentSize = "$($jsonlBytes.Length) bytes"
-        sha256 = $jsonlHash
+        contentSize = "$($jsonl.bytes) bytes"
+        sha256 = ($jsonl.hash -replace '^sha256:','')
     }
 
     [ordered]@{
@@ -112,9 +98,7 @@ $catalog = [ordered]@{
     dataset = @($datasets)
 }
 
-$catalog |
-    ConvertTo-Json -Depth 100 |
-    Set-Content $outputPath -Encoding utf8
+[IO.File]::WriteAllText($outputPath, (($catalog | ConvertTo-Json -Depth 100).ReplaceLineEndings("`n") + "`n"))
 
 Write-Host ""
 Write-Host "JSON-LD CATALOG GENERATION PASSED"

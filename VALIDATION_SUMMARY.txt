@@ -1,26 +1,16 @@
-HOLISTIX OPEN BIOHACKING DATA PROJECT v1.4
-RELEASE VALIDATION SUMMARY
+Holistix Open Biohacking Data Project
+Scientific remediation release candidate v1.6.0-rc.1
+Subject dataset v1.3
 
-Project release: v1.4
-Subject dataset version: v1.2
+Canonical CSV/JSON pairs                  8
+Canonical JSONL exports                  8
+Stable reviewed record IDs             111
+Dolma documents                         92
+Records excluded from corpus            19
+Data Package resources                  74
+Candidate SHA-256 index entries         84
 
-json_files: 49
-csv_files: 8
-
-products: 13
-technologies: 18
-
-claims: 111
-evidence_records: 111
-safety_records: 111
-dataset_records: 111
-
-JSON parse errors: 0
-
-VALIDATION RESULT: PASS
-
-Notes:
-- The eight public subject datasets remain at v1.2.
-- This validation confirms file counts and JSON parsing.
-- It does not independently verify every scientific citation,
-  product specification, medical claim, or third-party source.
+The offline build verifies the audit and corpus, Data Package resource hashes,
+release metadata, and staged checksums. The package includes historical v1.2
+data alongside the v1.3 candidate. See the build manifest for staged file hashes
+and methodology/unresolved-scientific-issues.md for corpus exclusion reasons.

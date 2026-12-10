@@ -3,10 +3,10 @@
   "name": "Holistix Open Biohacking Data Project",
   "publisher": "Holistix International",
   "release": {
-    "project_version": "1.5.0",
-    "dataset_version": "1.2",
-    "release_status": "published",
-    "release_doi": "10.5281/zenodo.21862535",
+    "project_version": "1.6.0-rc.1",
+    "dataset_version": "1.3",
+    "release_status": "release_candidate",
+    "release_doi": null,
     "concept_doi": "10.5281/zenodo.20978709"
   },
   "current_public_release": {

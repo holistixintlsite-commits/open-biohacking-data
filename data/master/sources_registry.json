@@ -1,218 +1,302 @@
 [
   {
-    "source_id": "source_type.educational_terminology_device_category_context",
-    "source_type": "Educational terminology / device-category context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.aad",
+    "id": "source.aad",
+    "source_type": "Clinical guideline",
+    "title": "Guidelines of care for the management of acne vulgaris",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38300170/",
+    "url_or_locator": "https://pubmed.ncbi.nlm.nih.gov/38300170/",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_claim_boundary_context",
-    "source_type": "Safety guidance / claim-boundary context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.acne",
+    "id": "source.acne",
+    "source_type": "Systematic review",
+    "title": "Blue-Light Therapy for Acne Vulgaris: A Systematic Review and Meta-Analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31712293/",
+    "url_or_locator": "https://pubmed.ncbi.nlm.nih.gov/31712293/",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.consumer_comparison_context_buyer_education",
-    "source_type": "Consumer comparison context / buyer education",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.blue",
+    "id": "source.blue",
+    "source_type": "Narrative review",
+    "title": "Blue Light in Dermatology",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8307003/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8307003/",
+    "third_party_rights": "CC-BY-4.0",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.manufacturer_instruction_consumer_safety_context",
-    "source_type": "Manufacturer instruction / consumer safety context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.carb",
+    "id": "source.carb",
+    "source_type": "Regulatory registry",
+    "title": "List of CARB-Certified Air Cleaning Devices",
+    "url": "https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices",
+    "url_or_locator": "https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices",
+    "third_party_rights": "State agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.scientific_review",
-    "source_type": "Scientific review",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.cie",
+    "id": "source.cie",
+    "source_type": "Scientific position statement",
+    "title": "CIE Position Statement on the Blue Light Hazard",
+    "url": "https://files.cie.co.at/Pubs/PS/CIE%20Position%20Statement%20on%20Blue%20Light%20Hazard%20%28April%202019%29.pdf",
+    "url_or_locator": "https://files.cie.co.at/Pubs/PS/CIE%20Position%20Statement%20on%20Blue%20Light%20Hazard%20%28April%202019%29.pdf",
+    "third_party_rights": "Publisher material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.device_specification_manufacturer_instruction_context",
-    "source_type": "Device specification / manufacturer-instruction context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.clearance",
+    "id": "source.clearance",
+    "source_type": "Regulatory guidance",
+    "title": "FDA Premarket Notification 510(k)",
+    "url": "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k",
+    "url_or_locator": "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.regulatory_agency_reference",
-    "source_type": "Regulatory / agency reference",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.emc",
+    "id": "source.emc",
+    "source_type": "Regulatory guidance",
+    "title": "FDA: Electromagnetic Compatibility (EMC) of Medical Devices",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electromagnetic-compatibility-emc-medical-devices",
+    "url_or_locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electromagnetic-compatibility-emc-medical-devices",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.open_data_maintenance_context",
-    "source_type": "Open data maintenance context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.ftc",
+    "id": "source.ftc",
+    "source_type": "Regulatory guidance",
+    "title": "FTC Health Products Compliance Guidance",
+    "url": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+    "url_or_locator": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_chemistry_context",
-    "source_type": "Educational terminology / chemistry context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.hbottle",
+    "id": "source.hbottle",
+    "source_type": "Laboratory study",
+    "title": "Electrolytic hydrogen-generating bottle supplies drinking water with free/combined chlorine and ozone repressed within safety standard under hydrogen-rich conditions",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8130662/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8130662/",
+    "third_party_rights": "CC-BY-NC-SA-4.0",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_measurement_context",
-    "source_type": "Educational terminology / measurement context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.heat",
+    "id": "source.heat",
+    "source_type": "Public-health guidance",
+    "title": "CDC/NIOSH Heat-related Illnesses",
+    "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+    "url_or_locator": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_measurement_unit_context",
-    "source_type": "Educational terminology / measurement-unit context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.henry",
+    "id": "source.henry",
+    "source_type": "Thermochemical reference",
+    "title": "NIST Chemistry WebBook: Hydrogen, Henry's Law data",
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=10",
+    "url_or_locator": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=10",
+    "third_party_rights": "NIST database, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_storage_context",
-    "source_type": "Educational terminology / storage context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.hreview",
+    "id": "source.hreview",
+    "source_type": "Systematic review",
+    "title": "Hydrogen Water: Extra Healthy or a Hoax? A Systematic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816294/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816294/",
+    "third_party_rights": "CC-BY-4.0",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.consumer_comparison_context_measurement_caution",
-    "source_type": "Consumer comparison context / measurement caution",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.hz",
+    "id": "source.hz",
+    "source_type": "Metrology reference",
+    "title": "NIST SI Units: Time",
+    "url": "https://www.nist.gov/pml/owm/si-units-time",
+    "url_or_locator": "https://www.nist.gov/pml/owm/si-units-time",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_wavelength_context",
-    "source_type": "Educational terminology / wavelength context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.ions",
+    "id": "source.ions",
+    "source_type": "Public-health technical reference",
+    "title": "EPA: What are ionizers and other ozone generating air cleaners?",
+    "url": "https://www.epa.gov/indoor-air-quality-iaq/what-are-ionizers-and-other-ozone-generating-air-cleaners",
+    "url_or_locator": "https://www.epa.gov/indoor-air-quality-iaq/what-are-ionizers-and-other-ozone-generating-air-cleaners",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_heat_exposure_context",
-    "source_type": "Educational terminology / heat-exposure context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.ir",
+    "id": "source.ir",
+    "source_type": "Radiation protection reference",
+    "title": "ICNIRP Infrared Warming Cabins",
+    "url": "https://www.icnirp.org/en/applications/infrared-warming-cabins/infrared-warming-cabins.html",
+    "url_or_locator": "https://www.icnirp.org/en/applications/infrared-warming-cabins/infrared-warming-cabins.html",
+    "third_party_rights": "Publisher material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_heat_exposure_context",
-    "source_type": "Safety guidance / heat-exposure context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.irrev",
+    "id": "source.irrev",
+    "source_type": "Systematic review",
+    "title": "Clinical Effects of Regular Dry Sauna Bathing: A Systematic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5941775/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5941775/",
+    "third_party_rights": "CC-BY-4.0",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_consumer_wellness_context",
-    "source_type": "Safety guidance / consumer wellness context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.k093963",
+    "id": "source.k093963",
+    "source_type": "Device-specific FDA record",
+    "title": "FDA 510(k) K093963: Quasar Blue Light Therapy System",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K093963",
+    "url_or_locator": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K093963",
+    "third_party_rights": "Government record includes third-party submission materials, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.consumer_comparison_context_terminology_separation",
-    "source_type": "Consumer comparison context / terminology separation",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.mood",
+    "id": "source.mood",
+    "source_type": "Review and meta-analysis",
+    "title": "Air ions and mood outcomes: a review and meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598548/",
+    "third_party_rights": "CC-BY-2.0",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_implanted_cardiac_device_context",
-    "source_type": "Safety guidance / implanted cardiac device context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.nrc",
+    "id": "source.nrc",
+    "source_type": "Radiation protection reference",
+    "title": "NRC: Negative Ion Products Containing Radioactive Material",
+    "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/negative-ion-products-containing-radioactive-material",
+    "url_or_locator": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/negative-ion-products-containing-radioactive-material",
+    "third_party_rights": "US federal agency material with credited third-party material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_implanted_electronic_device_context",
-    "source_type": "Safety guidance / implanted electronic device context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.optical",
+    "id": "source.optical",
+    "source_type": "Exposure guideline",
+    "title": "ICNIRP Guidelines on Limits of Exposure to Incoherent Visible and Infrared Radiation",
+    "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPbroadband.pdf",
+    "url_or_locator": "https://www.icnirp.org/cms/upload/publications/ICNIRPbroadband.pdf",
+    "third_party_rights": "Publisher material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_precautionary_use_context",
-    "source_type": "Safety guidance / precautionary use context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.orp",
+    "id": "source.orp",
+    "source_type": "Model analysis and narrative review",
+    "title": "ORP should not be used to estimate or compare concentrations of aqueous H2: An in silico analysis and narrative synopsis",
+    "url": "https://doi.org/10.3389/frfst.2022.1007001",
+    "url_or_locator": "https://doi.org/10.3389/frfst.2022.1007001",
+    "third_party_rights": "CC-BY-4.0",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_medical_history_context",
-    "source_type": "Safety guidance / medical-history context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.ozone",
+    "id": "source.ozone",
+    "source_type": "Public-health guidance",
+    "title": "EPA: Ozone Generators that are Sold as Air Cleaners",
+    "url": "https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cleaners",
+    "url_or_locator": "https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cleaners",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_electronic_pump_context",
-    "source_type": "Safety guidance / electronic pump context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.pbm",
+    "id": "source.pbm",
+    "source_type": "Reporting methods article",
+    "title": "Parameter Reproducibility in Photobiomodulation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4799704/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4799704/",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_implanted_hearing_device_context",
-    "source_type": "Safety guidance / implanted hearing-device context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.pemf",
+    "id": "source.pemf",
+    "source_type": "Narrative review",
+    "title": "The Use of Pulsed Electromagnetic Field to Modulate Inflammation and Improve Tissue Regeneration: A Review",
+    "url": "https://doi.org/10.1089/bioe.2019.0026",
+    "url_or_locator": "https://doi.org/10.1089/bioe.2019.0026",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_cardiac_condition_context",
-    "source_type": "Safety guidance / cardiac-condition context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.physio",
+    "id": "source.physio",
+    "source_type": "Model-specific manufacturer labeling",
+    "title": "Orthofix PhysioStim Instruction Manual, Prescription Information",
+    "url": "https://orthofix.com/wp-content/uploads/2023/07/PS-2303-AW-20123489-PhysioStim-Manual-CE-Update-Rev-AJ-v4-CLEAN.pdf#page=4",
+    "url_or_locator": "https://orthofix.com/wp-content/uploads/2023/07/PS-2303-AW-20123489-PhysioStim-Manual-CE-Update-Rev-AJ-v4-CLEAN.pdf#page=4",
+    "third_party_rights": "Manufacturer material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_bleeding_risk_context",
-    "source_type": "Safety guidance / bleeding-risk context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.schumann",
+    "id": "source.schumann",
+    "source_type": "Scientific explanatory resource",
+    "title": "NASA Scientific Visualization Studio: Lightning Reverb",
+    "url": "https://science.nasa.gov/svs/lightning-reverb/",
+    "url_or_locator": "https://science.nasa.gov/svs/lightning-reverb/",
+    "third_party_rights": "US federal agency material with credited source material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_complex_medical_condition_context",
-    "source_type": "Safety guidance / complex medical-condition context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.schumann_measure",
+    "id": "source.schumann_measure",
+    "source_type": "Primary measurement study",
+    "title": "Study of the variations in the Schumann resonances parameters measured in a southern Mediterranean environment",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32041049/",
+    "url_or_locator": "https://pubmed.ncbi.nlm.nih.gov/32041049/",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_recovery_status_context",
-    "source_type": "Safety guidance / recovery-status context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.si",
+    "id": "source.si",
+    "source_type": "Metrology reference",
+    "title": "NIST Guide to the SI, Chapter 7: Rules and Style Conventions for Expressing Values of Quantities",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values",
+    "url_or_locator": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values",
+    "third_party_rights": "US federal agency material, citation only",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.safety_guidance_age_specific_use_context",
-    "source_type": "Safety guidance / age-specific use context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.sleep",
+    "id": "source.sleep",
+    "source_type": "Controlled crossover study",
+    "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+    "url_or_locator": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   },
   {
-    "source_id": "source_type.educational_terminology_device_specification_context",
-    "source_type": "Educational terminology / device specification context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
-  },
-  {
-    "source_id": "source_type.educational_terminology_dose_measurement_context",
-    "source_type": "Educational terminology / dose measurement context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
-  },
-  {
-    "source_id": "source_type.educational_terminology_dose_calculation_context",
-    "source_type": "Educational terminology / dose calculation context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
-  },
-  {
-    "source_id": "source_type.educational_terminology_measurement_condition_context",
-    "source_type": "Educational terminology / measurement condition context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
-  },
-  {
-    "source_id": "source_type.educational_terminology_usage_context",
-    "source_type": "Educational terminology / usage context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
-  },
-  {
-    "source_id": "source_type.safety_guidance_consumer_device_use_context",
-    "source_type": "Safety guidance / consumer device use context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
-  },
-  {
-    "source_id": "source_type.safety_guidance_skin_comfort_context",
-    "source_type": "Safety guidance / skin comfort context",
-    "role": "classification_from_existing_dataset",
-    "specific_citation_required": true
+    "source_id": "source.thz",
+    "id": "source.thz",
+    "source_type": "Narrative review",
+    "title": "A Review of Feasible Applications of THz Waves in Medical Diagnostics and Treatments",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8837828/",
+    "url_or_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8837828/",
+    "third_party_rights": "Rights not established for reuse",
+    "reuse": "citation_metadata_only"
   }
 ]

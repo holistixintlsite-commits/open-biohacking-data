@@ -5,7 +5,9 @@ param(
 $ErrorActionPreference = "Stop"
 
 $metadata = Get-Content (Join-Path $Root "project_metadata.json") -Raw | ConvertFrom-Json -DateKind String
-$candidate = $metadata.release_candidate
+$candidate = $metadata.release ?? $metadata.release_candidate
+$previous = $metadata.previous_release ?? $metadata.project
+$previousDoi = $previous.release_doi ?? $metadata.identifiers.current_release_doi
 $ProjectVersion = $candidate.project_version
 $DatasetVersion = $candidate.dataset_version
 $datasetDir = Join-Path $Root "data/datasets/v$DatasetVersion"
@@ -290,14 +292,14 @@ $package = [ordered]@{
     identifiers = [ordered]@{
         concept_doi = "10.5281/zenodo.20978709"
         release_doi = $candidate.release_doi
-        previous_release_doi = $metadata.identifiers.current_release_doi
+        previous_release_doi = $previousDoi
     }
 
     versioning = [ordered]@{
         project_release = $ProjectVersion
         canonical_subject_dataset_release = $DatasetVersion
-        previous_project_release = $metadata.project.project_version
-        previous_project_release_doi = $metadata.identifiers.current_release_doi
+        previous_project_release = $previous.project_version
+        previous_project_release_doi = $previousDoi
         versioning_rule = "Project release versions and subject dataset versions are independently managed. A project release does not automatically increment unchanged subject datasets."
     }
 

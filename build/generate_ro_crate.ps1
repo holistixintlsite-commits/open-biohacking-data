@@ -48,7 +48,7 @@ $graph.Add(
         name = $package.title
         description = $package.description
         version = $package.version
-        identifier = $package.id
+        identifier = if ($package.identifiers.release_doi) { "https://doi.org/$($package.identifiers.release_doi)" } else { $package.id }
         url = $package.homepage
         license = [ordered]@{
             "@id" = "https://creativecommons.org/licenses/by/4.0/"

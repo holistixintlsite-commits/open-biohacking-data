@@ -11,18 +11,20 @@ $outputPath = Join-Path $Root "supersession_registry.json"
 $metadata = Get-Content $metadataPath -Raw | ConvertFrom-Json
 $identity = Get-Content $identityPath -Raw | ConvertFrom-Json
 
+$candidate = $metadata.release_candidate
+$prior = $metadata.previous_release
 $registry = [ordered]@{
     project = "Holistix Open Biohacking Data Project"
     concept_doi = $metadata.identifiers.concept_doi
     canonical_metadata_source = "project_metadata.json"
 
     release_candidate = [ordered]@{
-        version = $identity.release.project_version
-        dataset_version = $identity.release.dataset_version
-        doi = $identity.release.release_doi
-        status = $identity.release.release_status
-        predecessor_version = $identity.current_public_release.project_version
-        predecessor_doi = $identity.current_public_release.release_doi
+        version = $candidate.project_version
+        dataset_version = $candidate.dataset_version
+        doi = $candidate.release_doi
+        status = $candidate.release_status
+        predecessor_version = $prior.project_version ?? $identity.current_public_release.project_version
+        predecessor_doi = $prior.release_doi ?? $identity.current_public_release.release_doi
     }
 
     current_public_release = [ordered]@{
@@ -32,8 +34,8 @@ $registry = [ordered]@{
     }
 
     previous_release = [ordered]@{
-        version = "1.4"
-        doi = "10.5281/zenodo.21574706"
+        version = $prior.project_version ?? "1.4"
+        doi = $prior.release_doi ?? $metadata.identifiers.previous_v1_4_doi
         status = "historical"
         relation = "superseded-by-current"
         superseded_by_version = $identity.current_public_release.project_version
@@ -41,6 +43,15 @@ $registry = [ordered]@{
     }
 
     release_lineage = @(
+        if ($prior) {
+            [ordered]@{
+                version = "1.4"
+                doi = $metadata.identifiers.previous_v1_4_doi
+                status = "historical"
+                superseded_by_version = $prior.project_version
+                superseded_by_doi = $prior.release_doi
+            }
+        }
         [ordered]@{
             version = "1.3"
             doi = $metadata.identifiers.previous_v1_3_doi

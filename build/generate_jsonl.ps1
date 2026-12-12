@@ -5,7 +5,8 @@ param(
 $ErrorActionPreference = "Stop"
 
 $metadata = Get-Content (Join-Path $Root "project_metadata.json") -Raw | ConvertFrom-Json -DateKind String
-$version = $metadata.release_candidate.dataset_version
+$release = $metadata.release ?? $metadata.release_candidate
+$version = $release.dataset_version
 $sourceDir = Join-Path $Root "data/datasets/v$version"
 $outputDir = Join-Path $Root "data/jsonl/v$version"
 

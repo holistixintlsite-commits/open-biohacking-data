@@ -25,12 +25,17 @@ $releaseStatus = $identity.release.release_status
 $releaseDoi = $identity.release.release_doi
 $conceptDoi = $identity.release.concept_doi
 
-if ($projectVersion -cnotmatch '^\d+\.\d+\.\d+-rc\.\d+$' -or
+$isCandidate = $projectVersion -cmatch '^\d+\.\d+\.\d+-rc\.\d+$' -and
+    $releaseStatus -ceq "release_candidate" -and $null -eq $releaseDoi
+$isStable = $projectVersion -cmatch '^\d+\.\d+\.\d+$' -and
+    $releaseStatus -ceq "published" -and $releaseDoi -cmatch '^10\.5281/zenodo\.[1-9]\d+$' -and
+    $releaseDoi -cne $conceptDoi -and $releaseDoi -ceq $identity.current_public_release.release_doi
+
+if ((-not $isCandidate -and -not $isStable) -or
     $datasetVersion -cnotmatch '^\d+\.\d+$' -or
     $package.version -cne $projectVersion -or $package.dataset_version -cne $datasetVersion -or
-    $releaseStatus -cne "release_candidate" -or $package.release_status -cne $releaseStatus -or
-    $null -ne $releaseDoi -or $null -ne $package.identifiers.release_doi) {
-    throw "The package and identity must describe the same unreleased candidate."
+    $package.release_status -cne $releaseStatus -or $package.identifiers.release_doi -cne $releaseDoi) {
+    throw "The package and identity must describe the same release."
 }
 
 $stage = Join-Path $OutputRoot "v$projectVersion"
@@ -106,7 +111,9 @@ function Copy-CanonicalFolder {
 $coreFiles = @(
     "README.md",
     "CHANGELOG.md",
+    "RELEASE_NOTES_v1.4.md",
     "RELEASE_NOTES_v1.5.md",
+    "REVIEW_AND_AUTHORSHIP_POLICY.md",
     "RELEASE_NOTES_v1.6.0-rc.1.md",
     "LICENSE_DATA.txt",
     "LICENSE",
@@ -133,6 +140,8 @@ $coreFiles = @(
     "ai-reference.md",
     "llms.txt"
 )
+
+if ($isStable) { $coreFiles += "RELEASE_NOTES_v$projectVersion.md" }
 
 foreach ($file in $coreFiles) {
     $source = Join-Path $Root $file
@@ -276,7 +285,7 @@ $packageFileCount = (
 ).Count
 
 Write-Host ""
-Write-Host "RELEASE CANDIDATE BUILD PASSED"
+Write-Host "RELEASE BUILD PASSED"
 Write-Host "-------------------------------"
 Write-Host "Project version:" $projectVersion
 Write-Host "Dataset version:" $datasetVersion

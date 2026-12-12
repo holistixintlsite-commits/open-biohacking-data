@@ -6,9 +6,11 @@ $ErrorActionPreference = "Stop"
 
 $outputPath = Join-Path $Root "provenance.generated.json"
 $metadata = Get-Content (Join-Path $Root "project_metadata.json") -Raw | ConvertFrom-Json
-$candidate = $metadata.release_candidate
+$candidate = $metadata.release ?? $metadata.release_candidate
+$previous = $metadata.previous_release ?? $metadata.project
+$previousDoi = $previous.release_doi ?? $metadata.identifiers.current_release_doi
 $datasetVersion = $candidate.dataset_version
-$archivedDatasetVersion = $metadata.project.dataset_version
+$archivedDatasetVersion = $previous.dataset_version
 
 $inputs = @(
     "project_metadata.json",
@@ -127,7 +129,7 @@ $provenance = [ordered]@{
         status = $candidate.release_status
         release_doi = $candidate.release_doi
         concept_doi = $metadata.identifiers.concept_doi
-        archived_release_doi = $metadata.identifiers.current_release_doi
+        archived_release_doi = $previousDoi
     }
 
     generation = [ordered]@{

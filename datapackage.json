@@ -4,9 +4,9 @@
   "name": "holistix-open-biohacking-data",
   "title": "Holistix Open Biohacking Data Project",
   "description": "Open structured reference data for wellness technologies, product specifications, safety information, evidence metadata, claim boundaries, provenance, and machine-readable product intelligence.",
-  "version": "1.6.0-rc.1",
+  "version": "1.6.0",
   "dataset_version": "1.3",
-  "release_status": "release_candidate",
+  "release_status": "published",
   "id": "https://doi.org/10.5281/zenodo.20978709",
   "homepage": "https://www.holistixintl.com/pages/open-biohacking-data-index",
   "repository": "https://github.com/holistixintlsite-commits/open-biohacking-data",
@@ -19,11 +19,11 @@
   ],
   "identifiers": {
     "concept_doi": "10.5281/zenodo.20978709",
-    "release_doi": null,
+    "release_doi": "10.5281/zenodo.25130817",
     "previous_release_doi": "10.5281/zenodo.21862535"
   },
   "versioning": {
-    "project_release": "1.6.0-rc.1",
+    "project_release": "1.6.0",
     "canonical_subject_dataset_release": "1.3",
     "previous_project_release": "1.5.0",
     "previous_project_release_doi": "10.5281/zenodo.21862535",
@@ -984,8 +984,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 2426,
-      "hash": "sha256:206bd1e88fcefc5069a750e1718ed5067b6111673bd70413e8f755fd5d38c292",
+      "bytes": 2282,
+      "hash": "sha256:0f628872e52fce725ed1704aa25721603f654cbddcafd8ea340d8122d88c2eef",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },
@@ -1050,8 +1050,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 742,
-      "hash": "sha256:ddfcbc9dccec86947292408f66238cd412bcc33ac18d5edc16a9b54eaab7d2c8",
+      "bytes": 729,
+      "hash": "sha256:53219cdb287769c28ebff87171fe8f979aa26885b86e050e16f03d6ab855f9cd",
       "role": "registry-or-ai-infrastructure",
       "canonical": true
     },

@@ -18,13 +18,13 @@ Holistix International sells wellness and biohacking products, but this data pro
 
 ## Current Version Context
 
-The repository release candidate is v1.6.0-rc.1 with subject dataset v1.3. The published v1.5.0 archive contains dataset v1.2 and has version DOI 10.5281/zenodo.21862535. DOI 10.5281/zenodo.20978709 identifies the project across versions. The release candidate has no version DOI.
+Project release **v1.6.0** contains eight scientifically revised **v1.3** subject datasets. [Release notes](RELEASE_NOTES_v1.6.0.md).
 
 Use [the canonical manifest](manifest.json) for v1.3 CSV and JSON, [the audit ledger](methodology/scientific-audit.generated.json) for citation traceability, and [the corpus manifest](corpus/v1.3/manifest.json) for the eligible educational subset.
 
 ## DOI and Citation
 
-For the candidate, cite the repository and v1.6.0-rc.1 using [CITATION.cff](CITATION.cff). For the published v1.5.0 archive, cite its [release DOI](https://doi.org/10.5281/zenodo.21862535). DOI 10.5281/zenodo.20978710 identifies the earlier v1.2.1 archive.
+Use [CITATION.cff](CITATION.cff) and the [version DOI 10.5281/zenodo.25130817](https://doi.org/10.5281/zenodo.25130817). The [concept DOI 10.5281/zenodo.20978709](https://doi.org/10.5281/zenodo.20978709) identifies the full project series. The [v1.5.0 DOI 10.5281/zenodo.21862535](https://doi.org/10.5281/zenodo.21862535) identifies the previous archive.
 
 ## Canonical Project Pages
 

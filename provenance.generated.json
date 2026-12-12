@@ -1,10 +1,10 @@
 {
   "project": "Holistix Open Biohacking Data Project",
   "release": {
-    "project_version": "1.6.0-rc.1",
+    "project_version": "1.6.0",
     "dataset_version": "1.3",
-    "status": "release_candidate",
-    "release_doi": null,
+    "status": "published",
+    "release_doi": "10.5281/zenodo.25130817",
     "concept_doi": "10.5281/zenodo.20978709",
     "archived_release_doi": "10.5281/zenodo.21862535"
   },
@@ -19,62 +19,62 @@
   "inputs": [
     {
       "path": "project_metadata.json",
-      "sha256": "0389edbad42f229693163741052100f44871a345ee20d70d076509061ab3b682",
-      "bytes": 2572,
+      "sha256": "2d2c4c76cc8ce811fa5287ec6aa749721185e6a6b91732c8f078ec7cb5220154",
+      "bytes": 3251,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "datapackage.json",
-      "sha256": "191127775325f489dc33c4130a0f4b4d19992f1c02ded0fe7f385c6311001dc9",
-      "bytes": 44806,
+      "sha256": "ee6e51a91d20c59ce0459b96d18fe03ef7fc7ba284dd0307575b6a379d6dd746",
+      "bytes": 44809,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "project_identity.json",
-      "sha256": "f763d94afaf07e9f2b5794404f917ed3fa4ffaf4bbb5452040f6c91e251c083f",
-      "bytes": 1180,
+      "sha256": "910a19e49e346b089b1007e31085b0921fc46d3893feddf761dd473cf4a06e2b",
+      "bytes": 1188,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "supersession_registry.json",
-      "sha256": "a6f6c4e73bf6801b48bbda285b708cd1f9330ca6fad337b415b62e253535e796",
-      "bytes": 1333,
+      "sha256": "fac724ea3fcf418e90f59120adc352d6530c8449d66213225de095d3eb868123",
+      "bytes": 1535,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "catalog.jsonld",
-      "sha256": "bdb8ee4f75ea6fd44858801ec90a9c9e7acc7ab41d331670399218843da61ef7",
-      "bytes": 15717,
+      "sha256": "d5c8434f1de45fa7bac96d87b0226150202bb7ea54cbe7b1b879bdea0e0f8f42",
+      "bytes": 15771,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "ro-crate-metadata.json",
-      "sha256": "6b8d3d1b4978584904922e882de26a26bd347dbdd05ab9018ad115fa1272a844",
-      "bytes": 34017,
+      "sha256": "96dfff313bd36a7de2db180bb27596d20e2bba73cb5a15004fd40bb97f3710fd",
+      "bytes": 34012,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "DATA_DICTIONARY.md",
-      "sha256": "4a8055fa4d0198cc3789d03c5b61ec57d416baa4b3b81b4834390d5d8ffc586a",
-      "bytes": 8609,
+      "sha256": "961f7cde2252a2633245c1518bbbc8cee3c9e558621910c4a1ee9ee293517a2b",
+      "bytes": 8596,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "7c215e7d8461b10d01e7c0d16dcf17b7a4f0f9f200d4e200ee532143a3b9c1f2",
-      "bytes": 2443,
+      "sha256": "341d1214f35c002e372ca94938f093b4ccd9bd7250bc8aa0a096548d13b6c361",
+      "bytes": 2607,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "manifest.json",
-      "sha256": "b6545df0ab0bb46f94dc7aa4c0a63c12046e31bc53e17a563b8db95108c5e909",
-      "bytes": 13273,
+      "sha256": "363a1ac9f284c97349dddba098205fddb9c18f8b9371be2e6346733e912aab24",
+      "bytes": 13318,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "data/master/dataset_manifest.json",
-      "sha256": "206bd1e88fcefc5069a750e1718ed5067b6111673bd70413e8f755fd5d38c292",
-      "bytes": 2426,
+      "sha256": "0f628872e52fce725ed1704aa25721603f654cbddcafd8ea340d8122d88c2eef",
+      "bytes": 2282,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
@@ -207,8 +207,8 @@
   "generators": [
     {
       "path": "build/generate_scientific_release.py",
-      "sha256": "8a505bdd897905a5c501ffc6bb37e30fd5ad591af6df81d6cc33269579c95145",
-      "bytes": 14742,
+      "sha256": "f5167e1b252d3e494d73bab33e56eb0b56868737bc3da1828b78d167abc77514",
+      "bytes": 15124,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
@@ -219,26 +219,26 @@
     },
     {
       "path": "build/generate_interoperability.ps1",
-      "sha256": "219d7ee5155f3eab677187966c25433703d4363ce010e7123cd91594ad548a6e",
-      "bytes": 14992,
+      "sha256": "421c32ae49c137dce29c7b3d094f462667c613b85e8897e98b4117ef91c690d5",
+      "bytes": 15089,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_catalog_jsonld.ps1",
-      "sha256": "5c88bb6990d56947d7ee73c1572b0b828432480a4c5db9e8cc811aad8ac41686",
-      "bytes": 3789,
+      "sha256": "eef5dbabc94f5ab136ce94b00d61882cb0a7cd559c214cb58af5d933ca970b03",
+      "bytes": 3914,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_ro_crate.ps1",
-      "sha256": "c7f9a8432b76360f86acedda2840bc468283b030a4302598967e586730c1fab2",
-      "bytes": 2527,
+      "sha256": "4178ec4ef982d74bc64c82b68e20f558ad7b3fd8483ffe70e1c05ff088662699",
+      "bytes": 2632,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_jsonl.ps1",
-      "sha256": "37c70cec97cf9acacfeba8a6f369e5a463bacf331182d262c5fc308bffd2ed13",
-      "bytes": 1660,
+      "sha256": "399fbf3a67027907bb51cfd0f22fea7acb97368520d1fc423e1be38b129b40ed",
+      "bytes": 1701,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
@@ -249,20 +249,20 @@
     },
     {
       "path": "build/generate_supersession_registry.ps1",
-      "sha256": "98de5216215825abd6d1d1e437b6f854adce8e492a5b0eff52c0d7244d36d37d",
-      "bytes": 3056,
+      "sha256": "a2843bbd55fc2782a355a9dbc5a137b440a13e9d328d0af059c0868d489ca925",
+      "bytes": 3535,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/generate_provenance.ps1",
-      "sha256": "045778f5f1e11c78cb11a2831c755498779bc4a68f8b06a2c2be5a7db04d387c",
-      "bytes": 5351,
+      "sha256": "4ffb678f368b478a042c9257d0455e77bd990a3ec56fc7d438c21ca4438f074b",
+      "bytes": 5477,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     },
     {
       "path": "build/build_release.ps1",
-      "sha256": "bc7af733702a48d33cfb75f1ed1520ea0c3caf1eedb95a5770bacc37c2ceb771",
-      "bytes": 8270,
+      "sha256": "f68c618c5db8e72ab342a771139ba5e05be5ea2f3b6edb280eb36860316009b5",
+      "bytes": 8702,
       "hash_normalization": "UTF-8 without BOM; LF line endings"
     }
   ],

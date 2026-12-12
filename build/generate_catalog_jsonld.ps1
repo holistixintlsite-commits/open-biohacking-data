@@ -97,6 +97,9 @@ $catalog = [ordered]@{
     codeRepository = "https://github.com/holistixintlsite-commits/open-biohacking-data"
     dataset = @($datasets)
 }
+if ($package.identifiers.release_doi) {
+    $catalog["identifier"] = "https://doi.org/$($package.identifiers.release_doi)"
+}
 
 [IO.File]::WriteAllText($outputPath, (($catalog | ConvertTo-Json -Depth 100).ReplaceLineEndings("`n") + "`n"))
 

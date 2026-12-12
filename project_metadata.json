@@ -2,10 +2,10 @@
   "project": {
     "name": "Holistix Open Biohacking Data Project",
     "publisher": "Holistix International",
-    "project_version": "1.5.0",
-    "dataset_version": "1.2",
+    "project_version": "1.6.0",
+    "dataset_version": "1.3",
     "release_status": "published",
-    "release_date": "2026-08-09",
+    "release_date": "2026-12-12",
     "website": "https://www.holistixintl.com/pages/open-biohacking-data-index"
   },
   "release_candidate": {
@@ -16,19 +16,20 @@
     "release_doi": null
   },
   "identifiers": {
-    "current_release_doi": "10.5281/zenodo.21862535",
+    "current_release_doi": "10.5281/zenodo.25130817",
     "concept_doi": "10.5281/zenodo.20978709",
     "previous_v1_3_doi": "10.5281/zenodo.21033668",
     "previous_v1_2_1_doi": "10.5281/zenodo.20978710",
     "superseded_software_archive_doi": "10.5281/zenodo.21574659",
-    "previous_v1_4_doi": "10.5281/zenodo.21574706"
+    "previous_v1_4_doi": "10.5281/zenodo.21574706",
+    "previous_v1_5_doi": "10.5281/zenodo.21862535"
   },
   "repositories": {
     "github": "https://github.com/holistixintlsite-commits/open-biohacking-data",
-    "github_release": "https://github.com/holistixintlsite-commits/open-biohacking-data/releases/tag/v1.5.0",
-    "zenodo": "https://doi.org/10.5281/zenodo.21862535",
+    "github_release": "https://github.com/holistixintlsite-commits/open-biohacking-data/releases/tag/v1.6.0",
+    "zenodo": "https://doi.org/10.5281/zenodo.25130817",
     "hugging_face": "https://huggingface.co/datasets/HolistixOpen/open-biohacking-data",
-    "kaggle": "https://www.kaggle.com/dsv/18457138",
+    "kaggle": "https://www.kaggle.com/datasets/matttjardes/holistix-open-biohacking-data-project-v1-4",
     "internet_archive": null
   },
   "license": {
@@ -65,9 +66,26 @@
   },
   "metadata_policy": {
     "canonical_source": "project_metadata.json",
-    "current_release_doi_must_equal": "10.5281/zenodo.21862535",
+    "current_release_doi_must_equal": "10.5281/zenodo.25130817",
     "concept_doi_must_equal": "10.5281/zenodo.20978709",
     "historical_dois_must_not_be_used_as_current": true,
     "superseded_software_doi_must_not_be_used_as_current": true
+  },
+  "previous_release": {
+    "name": "Holistix Open Biohacking Data Project",
+    "publisher": "Holistix International",
+    "project_version": "1.5.0",
+    "dataset_version": "1.2",
+    "release_status": "published",
+    "release_date": "2026-08-09",
+    "website": "https://www.holistixintl.com/pages/open-biohacking-data-index",
+    "release_doi": "10.5281/zenodo.21862535"
+  },
+  "release": {
+    "project_version": "1.6.0",
+    "dataset_version": "1.3",
+    "release_status": "published",
+    "review_date": "2026-12-10",
+    "release_doi": "10.5281/zenodo.25130817"
   }
 }

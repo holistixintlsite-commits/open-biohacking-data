@@ -1,7 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this dataset or reference system, please cite it using the metadata below."
 title: "Holistix Open Biohacking Data Project"
-version: "1.6.0-rc.1"
+version: "1.6.0"
+date-released: 2026-12-12
+doi: "10.5281/zenodo.25130817"
 type: dataset
 
 authors:
@@ -33,7 +35,7 @@ abstract: >
   reference system covering wellness technologies, product specifications,
   claims, evidence metadata, safety records, source metadata, product-to-technology
   relationships, product digital twins, and eight public reference datasets.
-  This unpublished release candidate contains the v1.3 scientific remediation
+  This release contains the v1.3 scientific remediation
   of all eight subject datasets and a reviewed educational corpus.
 
 license: "CC-BY-4.0"

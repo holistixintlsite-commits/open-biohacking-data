@@ -53,8 +53,10 @@ def csv_text(fields, rows):
 
 def build():
     metadata = load_json("project_metadata.json")
-    candidate = metadata["release_candidate"]
-    archive = metadata["project"]
+    candidate = metadata.get("release", metadata["release_candidate"])
+    archive = metadata.get("previous_release", metadata["project"])
+    previous_doi = archive.get("release_doi", metadata["identifiers"]["current_release_doi"])
+    release_doi = candidate["release_doi"]
     version = candidate["dataset_version"]
     previous = archive["dataset_version"]
     reviewed = candidate["review_date"]
@@ -194,7 +196,7 @@ def build():
         outputs[json_path] = json_text(envelope)
         dataset_manifest.append({
             "dataset_id": slug, "version": version, "json_file": json_path,
-            "csv_file": csv_path, "status": "canonical_release_candidate", "record_count": len(corrected),
+            "csv_file": csv_path, "status": "canonical" if release_doi else "canonical_release_candidate", "record_count": len(corrected),
         })
 
     if checked_ids != set(audit) or len(checked_ids) != 111 or len(dataset_manifest) != 8:
@@ -226,15 +228,15 @@ def build():
     )
     for doc in manifest.get("documentation_files", []):
         if doc["file"] == "CHECKSUMS-SHA256.txt":
-            doc["purpose"] = "SHA-256 index for the v1.3 candidate and interoperability assets."
+            doc["purpose"] = "SHA-256 index for the v1.3 datasets and interoperability assets." if release_doi else "SHA-256 index for the v1.3 candidate and interoperability assets."
         elif doc["file"] == "RAW_LINKS.md":
-            doc["purpose"] = "Canonical v1.3 dataset paths and raw links after branch integration."
+            doc["purpose"] = "Canonical v1.3 dataset paths and raw download links." if release_doi else "Canonical v1.3 dataset paths and raw links after branch integration."
     manifest["doi"] = {
-        "version_doi": None, "version_doi_url": None,
+        "version_doi": release_doi, "version_doi_url": f"https://doi.org/{release_doi}" if release_doi else None,
         "concept_doi": metadata["identifiers"]["concept_doi"],
         "concept_doi_url": f"https://doi.org/{metadata['identifiers']['concept_doi']}",
-        "archived_release_doi": metadata["identifiers"]["current_release_doi"],
-        "archived_release_doi_url": f"https://doi.org/{metadata['identifiers']['current_release_doi']}",
+        "archived_release_doi": previous_doi,
+        "archived_release_doi_url": f"https://doi.org/{previous_doi}",
         **{key: value for key, value in manifest["doi"].items() if key.startswith(("previous_", "superseded_"))},
     }
     for entry in dataset_manifest:

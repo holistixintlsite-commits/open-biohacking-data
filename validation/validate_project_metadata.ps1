@@ -40,11 +40,11 @@ if ($metadataPath) {
 }
 
 if ($m) {
-    if ($m.project.project_version -ne "1.5.0") {
+    if ($m.project.project_version -cnotmatch '^\d+\.\d+\.\d+$') {
         Add-Error "Unexpected project version: $($m.project.project_version)"
     }
 
-    if ($m.project.dataset_version -ne "1.2") {
+    if ($m.project.dataset_version -cnotmatch '^\d+\.\d+$') {
         Add-Error "Unexpected dataset version: $($m.project.dataset_version)"
     }
 
@@ -52,7 +52,9 @@ if ($m) {
         Add-Error "Project release_status is not published."
     }
 
-    if ($m.identifiers.current_release_doi -ne "10.5281/zenodo.21862535") {
+    if ($m.identifiers.current_release_doi -cnotmatch '^10\.5281/zenodo\.[1-9]\d+$' -or
+        $m.identifiers.current_release_doi -cne $m.metadata_policy.current_release_doi_must_equal -or
+        $m.identifiers.current_release_doi -ceq $m.identifiers.concept_doi) {
         Add-Error "Unexpected current release DOI: $($m.identifiers.current_release_doi)"
     }
 
@@ -79,7 +81,8 @@ if ($projectPath) {
     try {
         $project = Get-Content $projectPath -Raw | ConvertFrom-Json
 
-        if ($project.zenodo_latest -ne "https://zenodo.org/records/21862535") {
+        if ($m -and ($project.zenodo_latest -cne "https://zenodo.org/records/$($m.identifiers.current_release_doi.Split('.')[-1])" -or
+            $project.zenodo_version -cne $m.project.project_version)) {
             Add-Error "Incorrect zenodo_latest in data\master\project.json: $($project.zenodo_latest)"
         }
     }
@@ -132,11 +135,19 @@ if ($datasetManifestPath -and $m) {
     $candidate = $m.release_candidate
     if ($candidate.project_version -cnotmatch '^\d+\.\d+\.\d+-rc\.\d+$' -or
         $candidate.dataset_version -cnotmatch '^\d+\.\d+$' -or
-        $candidate.dataset_version -ceq $m.project.dataset_version -or
         $candidate.release_status -cne "release_candidate" -or $null -ne $candidate.release_doi) {
         Add-Error "Invalid release candidate identity or unexpected release DOI."
     }
-    $datasetVersion = $candidate.dataset_version
+    if ($m.release -and ($m.release.project_version -cne $m.project.project_version -or
+        $m.release.dataset_version -cne $m.project.dataset_version -or
+        $m.release.release_status -cne $m.project.release_status -or
+        $m.release.release_doi -cne $m.identifiers.current_release_doi -or
+        $m.previous_release.release_doi -ceq $m.release.release_doi -or
+        $m.previous_release.dataset_version -ceq $m.release.dataset_version)) {
+        Add-Error "Stable release and archive identity mismatch."
+    }
+    $active = $m.release ?? $candidate
+    $datasetVersion = $active.dataset_version
     $datasetDirectory = "data/datasets/v$datasetVersion"
     $canonicalFiles = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
     $seenPaths = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
@@ -304,8 +315,8 @@ if ($errors.Count -gt 0) {
 Write-Host ""
 Write-Host "PROJECT METADATA VALIDATION PASSED"
 Write-Host "----------------------------------"
-Write-Host "Project version:" $m.release_candidate.project_version
-Write-Host "Dataset version:" $m.release_candidate.dataset_version
+Write-Host "Project version:" $active.project_version
+Write-Host "Dataset version:" $active.dataset_version
 Write-Host "Archived release DOI:" $m.identifiers.current_release_doi
 Write-Host "Concept DOI: 10.5281/zenodo.20978709"
 Write-Host "License: CC-BY-4.0"

@@ -10,15 +10,15 @@
   "version_history_page": "https://www.holistixintl.com/pages/open-biohacking-data-version-history",
   "ai_reference_page": "https://www.holistixintl.com/pages/ai-reference-file",
   "dataset_version": "v1.3",
-  "project_release": "v1.6.0-rc.1",
+  "project_release": "v1.6.0",
   "archived_release": "v1.5.0",
   "last_major_dataset_update": "2026-12-10",
   "current_release_theme": "Scientific data remediation",
   "license": "CC-BY-4.0",
   "resource_type": "Dataset",
   "doi": {
-    "version_doi": null,
-    "version_doi_url": null,
+    "version_doi": "10.5281/zenodo.25130817",
+    "version_doi_url": "https://doi.org/10.5281/zenodo.25130817",
     "concept_doi": "10.5281/zenodo.20978709",
     "concept_doi_url": "https://doi.org/10.5281/zenodo.20978709",
     "archived_release_doi": "10.5281/zenodo.21862535",
@@ -219,7 +219,7 @@
     "review_policy_file": "REVIEW_AND_AUTHORSHIP_POLICY.md"
   },
   "disclaimer": "The Holistix Open Biohacking Data Project is for educational and informational purposes only. It is not medical advice, diagnosis, treatment guidance, disease-prevention guidance, dosing guidance, clinical protocol guidance, or a substitute for consultation with a qualified healthcare professional. Users should consult qualified healthcare professionals for personal medical questions and follow manufacturer instructions for any wellness device.",
-  "release_status": "release_candidate",
+  "release_status": "published",
   "corpus_manifest": "corpus/v1.3/manifest.json",
   "audit_ledger": "methodology/scientific-audit.generated.json"
 }

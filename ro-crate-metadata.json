@@ -16,8 +16,8 @@
       "@type": "Dataset",
       "name": "Holistix Open Biohacking Data Project",
       "description": "Open structured reference data for wellness technologies, product specifications, safety information, evidence metadata, claim boundaries, provenance, and machine-readable product intelligence.",
-      "version": "1.6.0-rc.1",
-      "identifier": "https://doi.org/10.5281/zenodo.20978709",
+      "version": "1.6.0",
+      "identifier": "https://doi.org/10.5281/zenodo.25130817",
       "url": "https://www.holistixintl.com/pages/open-biohacking-data-index",
       "license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
@@ -698,8 +698,8 @@
       "@type": "File",
       "name": "dataset_manifest-json",
       "encodingFormat": "application/json",
-      "contentSize": "2426 bytes",
-      "sha256": "206bd1e88fcefc5069a750e1718ed5067b6111673bd70413e8f755fd5d38c292",
+      "contentSize": "2282 bytes",
+      "sha256": "0f628872e52fce725ed1704aa25721603f654cbddcafd8ea340d8122d88c2eef",
       "isPartOf": {
         "@id": "./"
       }
@@ -764,8 +764,8 @@
       "@type": "File",
       "name": "project-json",
       "encodingFormat": "application/json",
-      "contentSize": "742 bytes",
-      "sha256": "ddfcbc9dccec86947292408f66238cd412bcc33ac18d5edc16a9b54eaab7d2c8",
+      "contentSize": "729 bytes",
+      "sha256": "53219cdb287769c28ebff87171fe8f979aa26885b86e050e16f03d6ab855f9cd",
       "isPartOf": {
         "@id": "./"
       }

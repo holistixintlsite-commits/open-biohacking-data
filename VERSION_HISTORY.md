@@ -11,39 +11,16 @@ Project page: https://www.holistixintl.com/pages/open-biohacking-data-index
 
 ## Current Version Context
 
-Release candidate **v1.6.0-rc.1** contains candidate canonical dataset **v1.3**. Its version DOI is pending publication.
+Project release **v1.6.0** contains eight scientifically revised **v1.3** subject datasets. [Release notes](RELEASE_NOTES_v1.6.0.md).
 
-Published project v1.5.0 contains dataset **v1.2**.
+Holistix International maintains this educational reference with AI-assisted drafting. The editorial evidence audit used no systematic search protocol and has no documented independent medical review. The material provides general educational context. Personal medical decisions and device-use decisions require qualified advice and device-specific instructions.
 
-Current project release: **v1.5.0**
-
-Current archived project release: **v1.5.0**
-
-Previous archived project release: **v1.4**
-
-Current version DOI for archived v1.5.0 release:
-
-https://doi.org/10.5281/zenodo.21862535
-
-Previous v1.4 archive DOI:
-
-https://doi.org/10.5281/zenodo.21574706
-
-Previous v1.2.1 archive DOI:
-
-https://doi.org/10.5281/zenodo.20978710
-
-Project DOI / all versions:
-
-https://doi.org/10.5281/zenodo.20978709
+Use [CITATION.cff](CITATION.cff) and the [version DOI 10.5281/zenodo.25130817](https://doi.org/10.5281/zenodo.25130817). The [concept DOI 10.5281/zenodo.20978709](https://doi.org/10.5281/zenodo.20978709) identifies the full project series. The [v1.5.0 DOI 10.5281/zenodo.21862535](https://doi.org/10.5281/zenodo.21862535) identifies the previous archive.
 
 ## Suggested Citation
 
-Holistix International. (2026). *Holistix Open Biohacking Data Project v1.5.0* (v1.5.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21862535
+Tjardes, Matthew. (2026). *Holistix Open Biohacking Data Project* (Version 1.6.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25130817
 
-Plain-text citation:
-
-Holistix International. (2026). Holistix Open Biohacking Data Project v1.5.0 (v1.5.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21862535
 ## Versioning Model
 
 The project uses separate concepts for dataset version, archive release, and project documentation release.

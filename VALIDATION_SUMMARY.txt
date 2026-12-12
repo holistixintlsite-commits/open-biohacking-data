@@ -1,5 +1,5 @@
 Holistix Open Biohacking Data Project
-Scientific remediation release candidate v1.6.0-rc.1
+Scientific remediation release v1.6.0
 Subject dataset v1.3
 
 Canonical CSV/JSON pairs                  8
@@ -8,9 +8,9 @@ Stable reviewed record IDs             111
 Dolma documents                         92
 Records excluded from corpus            19
 Data Package resources                  74
-Candidate SHA-256 index entries         84
+Release SHA-256 index entries           84
 
 The offline build verifies the audit and corpus, Data Package resource hashes,
 release metadata, and staged checksums. The package includes historical v1.2
-data alongside the v1.3 candidate. See the build manifest for staged file hashes
+data alongside the v1.3 subject datasets. See the build manifest for staged file hashes
 and methodology/unresolved-scientific-issues.md for corpus exclusion reasons.

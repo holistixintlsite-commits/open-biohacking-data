@@ -12,7 +12,9 @@ This project is separate from the private Holistix Swarm Engine. The Swarm Engin
 
 ## Release Structure
 
-Project release candidate **v1.6.0-rc.1** includes eight scientifically revised **v1.3** subject datasets. Published project v1.5.0 archives dataset v1.2. See the [release notes](RELEASE_NOTES_v1.6.0-rc.1.md) and [dataset inventory](DATASETS.md).
+Project release **v1.6.0** contains eight scientifically revised **v1.3** subject datasets. [Release notes](RELEASE_NOTES_v1.6.0.md).
+
+Holistix International maintains this educational reference with AI-assisted drafting. The editorial evidence audit used no systematic search protocol and has no documented independent medical review. The material provides general educational context. Personal medical decisions and device-use decisions require qualified advice and device-specific instructions.
 
 ## Included Data
 
@@ -178,27 +180,11 @@ Product specifications and third-party information may change over time.
 
 ## Versioning
 
-The release candidate has no version DOI. The exact DOI below identifies the published v1.5.0 archive and its v1.2 subject data.
+Project release v1.6.0 uses subject dataset v1.3. The previous project release v1.5.0 retains the v1.2 archive.
 
 ## Citation
 
-
-
-Use the metadata in `CITATION.cff`.
-
-
-
-Concept DOI for all versions:
-
-
-
-`10.5281/zenodo.20978709`
-
-
-
-Exact v1.5.0 release DOI: `10.5281/zenodo.21862535`
-
-
+Use [CITATION.cff](CITATION.cff) and the [version DOI 10.5281/zenodo.25130817](https://doi.org/10.5281/zenodo.25130817). The [concept DOI 10.5281/zenodo.20978709](https://doi.org/10.5281/zenodo.20978709) identifies the full project series. The [v1.5.0 DOI 10.5281/zenodo.21862535](https://doi.org/10.5281/zenodo.21862535) identifies the previous archive.
 
 ## Public Project Pages
 

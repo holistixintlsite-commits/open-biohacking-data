@@ -5,7 +5,7 @@
   "name": "Holistix Open Biohacking Data Project",
   "description": "Open structured reference data for wellness technologies, product specifications, safety information, evidence metadata, claim boundaries, provenance, and machine-readable product intelligence.",
   "url": "https://www.holistixintl.com/pages/open-biohacking-data-index",
-  "version": "1.6.0-rc.1",
+  "version": "1.6.0",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "codeRepository": "https://github.com/holistixintlsite-commits/open-biohacking-data",
   "dataset": [
@@ -313,5 +313,6 @@
         }
       ]
     }
-  ]
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25130817"
 }

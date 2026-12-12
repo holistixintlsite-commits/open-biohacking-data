@@ -2,6 +2,10 @@
 
 This changelog records material project-level changes. Canonical subject datasets are versioned independently from project infrastructure.
 
+## [1.6.0] - 2026-12-12
+
+Stable scientific remediation release with v1.3 subject datasets and a separate educational corpus. See [release notes](RELEASE_NOTES_v1.6.0.md).
+
 ## [1.6.0-rc.1] - 2026-12-10
 
 Scientific remediation candidate with eight v1.3 subject datasets, 111 stable IDs, a source and rights audit, and an offline-built 92-document educational corpus. The candidate has no version DOI.
@@ -47,7 +51,7 @@ Concept DOI: 10.5281/zenodo.20978709
 
 ### Release boundary
 
-Version 1.5.0 is the current published interoperability and reproducibility release.
+Version 1.5.0 is the published interoperability and reproducibility release.
 
 v1.5 release DOI: 10.5281/zenodo.21862535
 

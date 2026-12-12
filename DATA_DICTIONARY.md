@@ -1,10 +1,10 @@
 # Holistix Open Biohacking Data Dictionary
 
-Project release: **v1.6.0-rc.1**
+Project release: **v1.6.0**
 
 Canonical subject dataset release: **v1.3**
 
-Release status: **release_candidate**
+Release status: **published**
 
 This document is generated from the tabular schemas embedded in datapackage.json.
 

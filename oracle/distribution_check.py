@@ -138,14 +138,15 @@ class Storefront(HTMLParser):
             self._json = None
 
 
-def objects(value):
+def objects(value, skip=()):
     if isinstance(value, dict):
         yield value
-        for item in value.values():
-            yield from objects(item)
+        for key, item in value.items():
+            if key not in skip:
+                yield from objects(item, skip)
     elif isinstance(value, list):
         for item in value:
-            yield from objects(item)
+            yield from objects(item, skip)
 
 
 def is_type(value, name):
@@ -170,7 +171,9 @@ def check_shopify(url, paths, expected, meta, repo, require_current_page):
     data, _ = fetch(url)
     html = data.decode("utf-8")
     doc = Storefront(html)
-    datasets = [o for o in objects(doc.schemas) if is_type(o, "Dataset")]
+    # An isPartOf Dataset describes the parent project, not this subject.
+    # Top-level, @graph and mainEntity subject declarations still all count.
+    datasets = [o for o in objects(doc.schemas, skip=("isPartOf",)) if is_type(o, "Dataset")]
     distributions = distribution_urls(datasets)
     notes = []
     if not require_current_page:

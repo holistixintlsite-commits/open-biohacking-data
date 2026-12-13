@@ -77,6 +77,15 @@ class DistributionCheck(unittest.TestCase):
             with self.assertRaisesRegex(v.Drift, r"competing Dataset.version 1\.2; expected 1\.3"):
                 v.check_shopify(page, [PATH], {PATH:PAYLOAD}, {}, REPO, False)
 
+    def test_parent_project_version_is_not_a_subject_declaration(self):
+        page = "https://example.com/subject"
+        schema = {"@graph":[{"@type":"Dataset", "version":"1.3",
+                             "distribution":[{"@type":"DataDownload","contentUrl":URL}],
+                             "isPartOf":{"@type":"Dataset", "version":"1.6.0"}}]}
+        markup = f'<script type="application/ld+json">{json.dumps(schema)}</script>'
+        with patch.object(v, "fetch", side_effect=lambda u: (markup.encode() if u==page else PAYLOAD, u)):
+            v.check_shopify(page, [PATH], {PATH:PAYLOAD}, {}, REPO, False)
+
     def test_unavailable_separate_from_drift(self):
         def unavailable():
             raise v.Unavailable("rate limited")

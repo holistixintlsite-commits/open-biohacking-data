@@ -173,6 +173,14 @@ def check_shopify(url, paths, expected, meta, repo, require_current_page):
     datasets = [o for o in objects(doc.schemas) if is_type(o, "Dataset")]
     distributions = distribution_urls(datasets)
     notes = []
+    if not require_current_page:
+        expected_version = re.search(r"/v(\d+\.\d+)/", paths[0]).group(1)
+        versions = {str(d["version"]).removeprefix("v") for d in datasets if d.get("version") is not None}
+        if expected_version not in versions:
+            notes.append(f"Dataset.version {expected_version} missing")
+        stale_versions = sorted(versions - {expected_version})
+        if stale_versions:
+            notes.append(f"competing Dataset.version {', '.join(stale_versions)}; expected {expected_version}")
     for path in paths:
         hrefs = sorted(h for h in doc.hrefs if pinned_raw(h, repo, path))
         schema_hrefs = sorted(h for h in distributions if pinned_raw(h, repo, path))

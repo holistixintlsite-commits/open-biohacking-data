@@ -40,7 +40,7 @@ class DistributionCheck(unittest.TestCase):
         self.assertFalse(v.pinned_raw("https://example.com/?from=" + URL, REPO, PATH))
 
     def test_rendered_schema_and_bytes_are_checked(self):
-        schema = {"@graph": [{"@type": "schema:Dataset", "distribution": [
+        schema = {"@graph": [{"@type": "schema:Dataset", "version": "1.3", "distribution": [
             {"@type": "https://schema.org/DataDownload", "contentUrl": URL}]}]}
         page = "https://www.example.com/index"
         markup = f'<a href="{URL}">CSV</a><script type="application/ld+json">{json.dumps(schema)}</script>'
@@ -60,11 +60,21 @@ class DistributionCheck(unittest.TestCase):
     def test_duplicate_stale_theme_schema_is_drift(self):
         page = "https://example.com/subject"
         stale = "https://cdn.shopify.com/s/files/1/files/test-v1-2.csv"
-        schema = [{"@type":"Dataset", "distribution":[{"@type":"DataDownload","contentUrl":h}]}
+        schema = [{"@type":"Dataset", "version":"1.3", "distribution":[{"@type":"DataDownload","contentUrl":h}]}
                   for h in (URL, stale)]
         markup = f'<script type="application/ld+json">{json.dumps(schema)}</script>'
         with patch.object(v, "fetch", side_effect=lambda u: (markup.encode() if u==page else PAYLOAD, u)):
             with self.assertRaisesRegex(v.Drift, "competing stale or unpinned"):
+                v.check_shopify(page, [PATH], {PATH:PAYLOAD}, {}, REPO, False)
+
+    def test_stale_theme_version_fails_even_with_current_downloads(self):
+        page = "https://example.com/subject"
+        schema = [{"@type":"Dataset", "version":version,
+                   "distribution":[{"@type":"DataDownload","contentUrl":URL}]}
+                  for version in ("1.2", "1.3")]
+        markup = f'<script type="application/ld+json">{json.dumps(schema)}</script>'
+        with patch.object(v, "fetch", side_effect=lambda u: (markup.encode() if u==page else PAYLOAD, u)):
+            with self.assertRaisesRegex(v.Drift, r"competing Dataset.version 1\.2; expected 1\.3"):
                 v.check_shopify(page, [PATH], {PATH:PAYLOAD}, {}, REPO, False)
 
     def test_unavailable_separate_from_drift(self):

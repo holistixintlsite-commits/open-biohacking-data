@@ -1,0 +1,7 @@
+# Public distribution validation
+
+Run `python3 -B oracle/distribution_check.py` from the repository root. No dependencies, accounts, secrets, or paid services are needed. Use `--platform github`, `shopify`, `zenodo`, `huggingface`, or `kaggle` (repeatable) to focus a run; use `--json` for machine-readable output.
+
+The validator reads the current version, DOI, and dataset paths from the checked-out public project metadata and manifest. It compares the release-tag file blobs, the latest Kaggle ZIP, the version DOI and Zenodo ZIP, and the Hugging Face main tree against canonical bytes, and checks Hugging Face Viewer row counts, automatic Parquet, Croissant metadata and a search query. On Shopify it checks the current index and printable chart for pinned downloads and current metadata, and checks the public structured download URLs on all eight dataset pages, including duplicate stale theme markup. This validates rendered egress, not the private Shopify admin settings. It does not change data or probe whether a dataset was used in training.
+
+A **DRIFT** result indicates unexpected public data or metadata or a missing URL; **UNAVAILABLE** means a platform could not be verified (including indexing delays, authentication barriers and rate limits). Both return a nonzero exit status, without claiming a mismatch when a provider was unavailable. Historical links are not required to change. The public, read-only Actions workflow runs daily and supports manual dispatch. Pull requests run only the offline unit tests.
